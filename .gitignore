@@ -24,3 +24,6 @@ CLASSLA-PIQA-Benchmark/systems/other-closed-models/API_key
 CLASSLA-PIQA-Benchmark/datasets
 Genre-Automatic-Identification-Benchmark/old-results-prompt-without-description
 .DS_Store
+ParlaSent-Benchmark/runs/
+ParlaSent-Benchmark/__pycache__/
+ParlaSent-Benchmark/ParlaSent_data
