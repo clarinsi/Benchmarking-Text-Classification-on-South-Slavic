@@ -47,6 +47,7 @@ MODELS = [
 ROOT = Path(__file__).resolve().parent
 ENDPOINT = "https://openrouter.ai/api/v1/chat/completions"
 BATCH_ENDPOINT = "https://openrouter.ai/api/v1/batches"
+MODELS_ENDPOINT = "https://openrouter.ai/api/v1/models"
 LABELS = {0: "Negative", 1: "Neutral", 2: "Positive"}
 LANGUAGES = {"UK": "en", "HR": "hr", "SRB": "sr", "BiH": "bs"}
 DESCRIPTION = {
@@ -151,6 +152,46 @@ def completion_record(result):
             "completion_id": result.get("id"), "usage": result.get("usage")}
 
 
+def error_detail(raw):
+    """OpenRouter's explanation from an error body, e.g. 'No endpoints found ...'."""
+    try:
+        error = json.loads(raw).get("error")
+        message = error.get("message") if isinstance(error, dict) else error
+        return message.strip() if isinstance(message, str) and message.strip() else None
+    except (TypeError, ValueError, AttributeError):
+        return (raw or "").strip()[:300] or None
+
+
+def model_catalog(timeout):
+    """Public model list: {model_id: set(supported_parameters)}, or None if unreachable."""
+    try:
+        with urlopen(Request(MODELS_ENDPOINT), timeout=timeout) as response:
+            data = json.load(response)["data"]
+        return {m["id"]: set(m.get("supported_parameters") or []) for m in data}
+    except (HTTPException, URLError, OSError, ValueError, KeyError, TypeError) as exc:
+        print(f"Warning: could not check OpenRouter's model list ({exc}); skipping parameter check",
+              file=sys.stderr, flush=True)
+        return None
+
+
+def check_supported_parameters(models, parameters, catalog):
+    """Fail before any paid call or checkpoint write if OpenRouter would refuse a model."""
+    sent = sorted(k for k in parameters if k != "provider")
+    problems = []
+    for model in models:
+        if model not in catalog:
+            problems.append(f"{model}: not in OpenRouter's model list (check the exact ID)")
+            continue
+        missing = [p for p in sent if p not in catalog[model]]
+        if missing:
+            hint = " (use --temperature default)" if "temperature" in missing else ""
+            problems.append(f"{model}: does not support {', '.join(missing)}{hint}")
+    if problems:
+        raise ValueError("OpenRouter would reject these runs (require_parameters is on, so "
+                         "it answers HTTP 404):\n  " + "\n  ".join(problems) +
+                         "\nRun these models separately with adjusted flags. Nothing was sent or saved.")
+
+
 def predict(index, row, model, parameters, key, args):
     payload = request_body(row, model, parameters)
     request = Request(ENDPOINT, data=json.dumps(payload).encode("utf-8"), headers={
@@ -170,7 +211,7 @@ def predict(index, row, model, parameters, key, args):
         except HTTPError as exc:
             with exc:
                 raw = exc.read().decode("utf-8", errors="replace")
-            message = f"HTTP {exc.code}: {exc.reason}"
+            message = f"HTTP {exc.code}: {error_detail(raw) or exc.reason}"
             retry = exc.code in {408, 429} or 500 <= exc.code < 600
             try:
                 delay = min(max(float(exc.headers.get("Retry-After", delay)), 0), 60)
@@ -446,6 +487,8 @@ def parse_args(argv):
     parser.add_argument("--batch-id", help="Recover an uncertain submission using its OpenRouter job ID (one model/dataset)")
     parser.add_argument("--limit", type=int, help="Smoke test: first N rows per dataset, isolated outputs")
     parser.add_argument("--dry-run", action="store_true", help="Validate input and print counts; no API calls or writes")
+    parser.add_argument("--skip-parameter-check", action="store_true",
+                        help="Do not check OpenRouter's model list for supported parameters before running")
     args = parser.parse_args(argv)
     if not args.models:
         parser.error("Add your OpenRouter model IDs to the MODELS list near the top of this script, or pass --models")
@@ -500,6 +543,10 @@ def main(argv=None):
         key = os.environ.get("OPENROUTER_API_KEY", "").strip()
         if not key:
             raise ValueError("Set OPENROUTER_API_KEY before running inference")
+        if not args.skip_parameter_check:
+            catalog = model_catalog(args.timeout)
+            if catalog is not None:
+                check_supported_parameters(args.models, parameters, catalog)
         output.mkdir(parents=True, exist_ok=True)
         with (output / ".lock").open("a") as lock:
             try:

@@ -45,6 +45,10 @@ class RunnerTests(unittest.TestCase):
         self.env = patch.dict(os.environ, {"OPENROUTER_API_KEY": "test-key"})
         self.env.start()
         self.addCleanup(self.env.stop)
+        # Offline: the model-list preflight sees every test model as fully supported.
+        self.catalog = patch.object(self.runner, "model_catalog", return_value=None)
+        self.catalog.start()
+        self.addCleanup(self.catalog.stop)
 
     def write_data(self):
         for code in ("BCS", "EN"):
@@ -371,6 +375,52 @@ class RunnerTests(unittest.TestCase):
             return self.batch_response([self.batch_result(99)])
         self.assertEqual(self.run_cli(self.batch_args(), bad_id), 1)
         self.assertFalse((self.output / "results.json").exists())
+
+    def test_unsupported_parameter_fails_before_any_call_or_checkpoint(self):
+        self.catalog.stop()
+        catalog = {"test/model": {"response_format", "max_tokens"}}
+        def no_requests(*args, **kwargs):
+            raise AssertionError("No inference request may be sent")
+        stderr = io.StringIO()
+        with patch.object(self.runner, "model_catalog", return_value=catalog), redirect_stderr(stderr):
+            self.assertEqual(self.run_cli(request=no_requests), 1)
+        self.assertIn("test/model: does not support temperature (use --temperature default)", stderr.getvalue())
+        self.assertFalse(self.output.exists())
+        with patch.object(self.runner, "model_catalog", return_value=catalog):
+            self.assertEqual(self.run_cli(self.args + ["--temperature", "default"]), 0)
+        self.catalog.start()
+
+    def test_unknown_model_id_fails_before_any_call(self):
+        self.catalog.stop()
+        stderr = io.StringIO()
+        with patch.object(self.runner, "model_catalog", return_value={"other/model": set()}), \
+                redirect_stderr(stderr):
+            self.assertEqual(self.run_cli(request=lambda *a, **k: self.fail("request sent")), 1)
+        self.assertIn("test/model: not in OpenRouter's model list", stderr.getvalue())
+        self.catalog.start()
+
+    def test_unreachable_model_list_only_warns(self):
+        self.catalog.stop()
+        def offline(request, **kwargs):
+            if request.full_url == self.runner.MODELS_ENDPOINT:
+                raise URLError("offline")
+            return self.request(request, **kwargs)
+        stderr = io.StringIO()
+        with redirect_stderr(stderr):
+            self.assertEqual(self.run_cli(request=offline), 0)
+        self.assertIn("skipping parameter check", stderr.getvalue())
+        self.catalog.start()
+
+    def test_http_error_message_includes_openrouter_explanation(self):
+        body = json.dumps({"error": {"code": 404, "message":
+            "No endpoints found that can handle the requested parameters."}}).encode()
+        def rejected(request, **kwargs):
+            raise HTTPError(request.full_url, 404, "Not Found", {}, io.BytesIO(body))
+        stderr = io.StringIO()
+        with redirect_stderr(stderr):
+            self.assertEqual(self.run_cli(request=rejected), 1)
+        self.assertIn("HTTP 404: No endpoints found that can handle the requested parameters.",
+                      stderr.getvalue())
 
     def test_original_404_checkpoint_can_upgrade_when_no_predictions_exist(self):
         def rejected(request, **kwargs):
