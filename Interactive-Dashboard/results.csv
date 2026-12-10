@@ -469,6 +469,58 @@ News Topic,DeepSeek-R1-Distill-Qwen-14B,Slovenian,macro_f1,0.385,deepseek-r1:14b
 News Topic,DeepSeek-R1-Distill-Qwen-14B,Slovenian,micro_f1,0.361,deepseek-r1:14b
 News Topic,GaMS-27B-Instruct,Slovenian,macro_f1,0.315,GaMS-27B
 News Topic,GaMS-27B-Instruct,Slovenian,micro_f1,0.312,GaMS-27B
+News Topic,GPT 6.1 Terra,Croatian,Macro F1,0.7379238505,openai/gpt-6.1-terra
+News Topic,GPT 6 Luna,Croatian,Macro F1,0.7322606195,openai/gpt-6-luna
+News Topic,GPT 5.4,Croatian,Macro F1,0.7410164808,openai/gpt-5.4
+News Topic,GPT 5.4 Pro,Croatian,Macro F1,0.723614757,openai/gpt-5.4-pro
+News Topic,GPT 6.1 Terra,Slovenian,Macro F1,0.7645805148,openai/gpt-6.1-terra
+News Topic,GPT 6 Luna,Slovenian,Macro F1,0.7490368925,openai/gpt-6-luna
+News Topic,GPT 5.4,Slovenian,Macro F1,0.746884677,openai/gpt-5.4
+News Topic,GPT 5.4 Pro,Slovenian,Macro F1,0.7726244524,openai/gpt-5.4-pro
+News Topic,GPT 6.1 Terra,Croatian,Micro F1,0.735395189,openai/gpt-6.1-terra
+News Topic,GPT 6 Luna,Croatian,Micro F1,0.7285223368,openai/gpt-6-luna
+News Topic,GPT 5.4,Croatian,Micro F1,0.7319587629,openai/gpt-5.4
+News Topic,GPT 5.4 Pro,Croatian,Micro F1,0.7250859107,openai/gpt-5.4-pro
+News Topic,GPT 6.1 Terra,Slovenian,Micro F1,0.7553191489,openai/gpt-6.1-terra
+News Topic,GPT 6 Luna,Slovenian,Micro F1,0.7375886525,openai/gpt-6-luna
+News Topic,GPT 5.4,Slovenian,Micro F1,0.7375886525,openai/gpt-5.4
+News Topic,GPT 5.4 Pro,Slovenian,Micro F1,0.7659574468,openai/gpt-5.4-pro
+News Topic,Gemini 4 Neon,Croatian,Macro F1,0.7468662055,google/gemini-4-neon
+News Topic,Gemini 4 Hydrogen,Croatian,Macro F1,0.7397141936,google/gemini-4-hydrogen
+News Topic,Gemini 3.1 Pro Preview,Croatian,Macro F1,0.7306510943,google/gemini-3.1-pro-preview
+News Topic,Gemini 3.1 Flash lite,Croatian,Macro F1,0.7142538005,google/gemini-3.1-flash-lite
+News Topic,Claude Sonnet 4.6,Croatian,Macro F1,0.7411250813,anthropic/claude-sonnet-4.6
+News Topic,Claude Opus 4.6,Croatian,Macro F1,0.7205138796,anthropic/claude-opus-4.6
+News Topic,Claude Haiku 4.5,Croatian,Macro F1,0.6871386429,anthropic/claude-haiku-4.5
+News Topic,Gemma 4 31B,Croatian,Macro F1,0.7301338795,google/gemma-4-31b-it
+News Topic,Gemma 4 26B,Croatian,Macro F1,0.7311156983,google/gemma-4-26b-a4b-it
+News Topic,Gemini 4 Neon,Croatian,Micro F1,0.7457044674,google/gemini-4-neon
+News Topic,Gemini 4 Hydrogen,Croatian,Micro F1,0.735395189,google/gemini-4-hydrogen
+News Topic,Gemini 3.1 Pro Preview,Croatian,Micro F1,0.7250859107,google/gemini-3.1-pro-preview
+News Topic,Gemini 3.1 Flash lite,Croatian,Micro F1,0.7147766323,google/gemini-3.1-flash-lite
+News Topic,Claude Sonnet 4.6,Croatian,Micro F1,0.7319587629,anthropic/claude-sonnet-4.6
+News Topic,Claude Opus 4.6,Croatian,Micro F1,0.7216494845,anthropic/claude-opus-4.6
+News Topic,Claude Haiku 4.5,Croatian,Micro F1,0.676975945,anthropic/claude-haiku-4.5
+News Topic,Gemma 4 31B,Croatian,Micro F1,0.7285223368,google/gemma-4-31b-it
+News Topic,Gemma 4 26B,Croatian,Micro F1,0.7319587629,google/gemma-4-26b-a4b-it
+News Topic,Gemini 4 Neon,Slovenian,Macro F1,0.7888197932,google/gemini-4-neon
+News Topic,Gemini 4 Hydrogen,Slovenian,Macro F1,0.7835736369,google/gemini-4-hydrogen
+News Topic,Gemini 3.1 Pro Preview,Slovenian,Macro F1,0.7672718306,google/gemini-3.1-pro-preview
+News Topic,Gemini 3.1 Flash lite,Slovenian,Macro F1,0.7727040259,google/gemini-3.1-flash-lite
+News Topic,Claude Sonnet 4.6,Slovenian,Macro F1,0.7373112029,anthropic/claude-sonnet-4.6
+News Topic,Claude Opus 4.6,Slovenian,Macro F1,0.7390251203,anthropic/claude-opus-4.6
+News Topic,Claude Haiku 4.5,Slovenian,Macro F1,0.6859627621,anthropic/claude-haiku-4.5
+News Topic,Gemma 4 31B,Slovenian,Macro F1,0.7648129189,google/gemma-4-31b-it
+News Topic,Gemma 4 26B,Slovenian,Macro F1,0.7593127849,google/gemma-4-26b-a4b-it
+News Topic,Gemini 4 Neon,Slovenian,Micro F1,0.780141844,google/gemini-4-neon
+News Topic,Gemini 4 Hydrogen,Slovenian,Micro F1,0.7730496454,google/gemini-4-hydrogen
+News Topic,Gemini 3.1 Pro Preview,Slovenian,Micro F1,0.7553191489,google/gemini-3.1-pro-preview
+News Topic,Gemini 3.1 Flash lite,Slovenian,Micro F1,0.7730496454,google/gemini-3.1-flash-lite
+News Topic,Claude Sonnet 4.6,Slovenian,Micro F1,0.7304964539,anthropic/claude-sonnet-4.6
+News Topic,Claude Opus 4.6,Slovenian,Micro F1,0.7304964539,anthropic/claude-opus-4.6
+News Topic,Claude Haiku 4.5,Slovenian,Micro F1,0.6666666667,anthropic/claude-haiku-4.5
+News Topic,Gemma 4 31B,Slovenian,Micro F1,0.7553191489,google/gemma-4-31b-it
+News Topic,Gemma 4 26B,Slovenian,Micro F1,0.7553191489,google/gemma-4-26b-a4b-it
 Parliamentary Speech Topic,ParlaCAP-classifier,Bosnian,macro_f1,0.6460589751,ParlaCAP-classifier
 Parliamentary Speech Topic,ParlaCAP-classifier,Bosnian,micro_f1,0.645631068,ParlaCAP-classifier
 Parliamentary Speech Topic,Gemma 3,Bosnian,macro_f1,0.5103113923,gemma3:27b
@@ -1049,8 +1101,8 @@ PIQA,GPT 6 Luna,Torlak Dialect (cyrillic),accuracy,0.96,openai/gpt-6-luna
 PIQA,GPT 6 Terra,Torlak Dialect (cyrillic),accuracy,0.96,openai/gpt-6.1-terra
 Sentiment,XLM-R-ParlaSent,Bosnian,macro_f1,0.6966958606,XLM-R-ParlaSent
 Sentiment,XLM-R-ParlaSent,Bosnian,micro_f1,0.7210526316,XLM-R-ParlaSent
-Sentiment,DeepSeek-R1-Distill-Qwen-14B,Bosnian,macro_f1,0.5676603766,deepseek-r1:14b
-Sentiment,DeepSeek-R1-Distill-Qwen-14B,Bosnian,micro_f1,0.5894736842,deepseek-r1:14b
+Sentiment,DeepSeek-R1,Bosnian,macro_f1,0.5676603766,deepseek-r1:14b
+Sentiment,DeepSeek-R1,Bosnian,micro_f1,0.5894736842,deepseek-r1:14b
 Sentiment,LLaMA 3.3,Bosnian,macro_f1,0.673139337,llama3.3:latest
 Sentiment,LLaMA 3.3,Bosnian,micro_f1,0.7105263158,llama3.3:latest
 Sentiment,Gemma 3,Bosnian,macro_f1,0.7183838384,gemma3:27b
@@ -1077,10 +1129,40 @@ Sentiment,Mistral Medium 3.1,Bosnian,macro_f1,0.6412158118,mistralai/mistral-med
 Sentiment,Mistral Medium 3.1,Bosnian,micro_f1,0.6736842105,mistralai/mistral-medium-3.1
 Sentiment,GaMS-27B-Instruct,Bosnian,macro_f1,0.5162670516,GaMS-27B
 Sentiment,GaMS-27B-Instruct,Bosnian,micro_f1,0.5473684211,GaMS-27B
+Sentiment,Gemini 4 Neon,Bosnian,macro_f1,0.7503315974,google/gemini-4-neon:batch
+Sentiment,Gemini 4 Hydrogen,Bosnian,macro_f1,0.6962121212,google/gemini-4-hydrogen:batch
+Sentiment,Gemini 3.1 Pro,Bosnian,macro_f1,0.7283961194,google/gemini-3.1-pro-preview:batch
+Sentiment,GPT 6.1 Terra,Bosnian,macro_f1,0.7157525588,openai/gpt-6.1-terra:batch
+Sentiment,Claude Opus 5.5,Bosnian,macro_f1,0.7090205188,anthropic/claude-opus-5.5:batch
+Sentiment,Gemini 2.5 Pro,Bosnian,macro_f1,0.730485768,google/gemini-2.5-pro
+Sentiment,GPT 6 Luna,Bosnian,macro_f1,0.7813041274,openai/gpt-6-luna:batch
+Sentiment,Gemini 3.1 Flash,Bosnian,macro_f1,0.7188756771,google/gemini-3.1-flash-lite:batch
+Sentiment,Claude Opus 5.5,Bosnian,macro_f1,0.7183234514,anthropic/claude-opus-5.5
+Sentiment,Claude Sonnet 4.6,Bosnian,macro_f1,0.7275770775,anthropic/claude-sonnet-4.6
+Sentiment,Claude Opus 4.6,Bosnian,macro_f1,0.7098754093,anthropic/claude-opus-4.6
+Sentiment,Claude Sonnet 5.5,Bosnian,macro_f1,0.7895052681,anthropic/claude-sonnet-5.5
+Sentiment,GPT 5.4,Bosnian,macro_f1,0.7327108388,openai/gpt-5.4
+Sentiment,Gemma 4 31b,Bosnian,macro_f1,0.7625336375,google/gemma-4-31b-it
+Sentiment,Gemma 4 26b,Bosnian,macro_f1,0.7185515873,google/gemma-4-26b-a4b-it
+Sentiment,Gemini 4 Neon,Bosnian,micro_f1,0.7947368421,google/gemini-4-neon:batch
+Sentiment,Gemini 4 Hydrogen,Bosnian,micro_f1,0.7631578947,google/gemini-4-hydrogen:batch
+Sentiment,GPT 6.1 Terra,Bosnian,micro_f1,0.7473684211,openai/gpt-6.1-terra:batch
+Sentiment,Claude Opus 5.5,Bosnian,micro_f1,0.7736842105,anthropic/claude-opus-5.5:batch
+Sentiment,GPT 6 Luna,Bosnian,micro_f1,0.8052631579,openai/gpt-6-luna:batch
+Sentiment,Gemini 3.1 Flash,Bosnian,micro_f1,0.7631578947,google/gemini-3.1-flash-lite:batch
+Sentiment,Claude Sonnet 4.6,Bosnian,micro_f1,0.7526315789,anthropic/claude-sonnet-4.6
+Sentiment,Claude Opus 4.6,Bosnian,micro_f1,0.7631578947,anthropic/claude-opus-4.6
+Sentiment,GPT 5.4,Bosnian,micro_f1,0.7631578947,openai/gpt-5.4
+Sentiment,Gemma 4 31b,Bosnian,micro_f1,0.7894736842,google/gemma-4-31b-it
+Sentiment,Gemma 4 26b,Bosnian,micro_f1,0.7842105263,google/gemma-4-26b-a4b-it
+Sentiment,Gemini 3.1 Pro,Bosnian,micro_f1,0.7789473684,google/gemini-3.1-pro-preview:batch
+Sentiment,Gemini 2.5 Pro,Bosnian,micro_f1,0.7736842105,google/gemini-2.5-pro
+Sentiment,Claude Opus 5.5,Bosnian,micro_f1,0.7842105263,anthropic/claude-opus-5.5
+Sentiment,Claude Sonnet 5.5,Bosnian,micro_f1,0.8157894737,anthropic/claude-sonnet-5.5
 Sentiment,XLM-R-ParlaSent,Croatian,macro_f1,0.6981174088,XLM-R-ParlaSent
 Sentiment,XLM-R-ParlaSent,Croatian,micro_f1,0.7193113772,XLM-R-ParlaSent
-Sentiment,DeepSeek-R1-Distill-Qwen-14B,Croatian,macro_f1,0.594812532,deepseek-r1:14b
-Sentiment,DeepSeek-R1-Distill-Qwen-14B,Croatian,micro_f1,0.6130239521,deepseek-r1:14b
+Sentiment,DeepSeek-R1,Croatian,macro_f1,0.594812532,deepseek-r1:14b
+Sentiment,DeepSeek-R1,Croatian,micro_f1,0.6130239521,deepseek-r1:14b
 Sentiment,LLaMA 3.3,Croatian,macro_f1,0.7278723723,llama3.3:latest
 Sentiment,LLaMA 3.3,Croatian,micro_f1,0.7425149701,llama3.3:latest
 Sentiment,Gemma 3,Croatian,macro_f1,0.7280316556,gemma3:27b
@@ -1107,40 +1189,40 @@ Sentiment,Mistral Medium 3.1,Croatian,macro_f1,0.7339183248,mistralai/mistral-me
 Sentiment,Mistral Medium 3.1,Croatian,micro_f1,0.755239521,mistralai/mistral-medium-3.1
 Sentiment,GaMS-27B-Instruct,Croatian,macro_f1,0.5216315961,GaMS-27B
 Sentiment,GaMS-27B-Instruct,Croatian,micro_f1,0.5673652695,GaMS-27B
-Sentiment,XLM-R-ParlaSent,English,macro_f1,0.7275634248,XLM-R-ParlaSent
-Sentiment,XLM-R-ParlaSent,English,micro_f1,0.7265384615,XLM-R-ParlaSent
-Sentiment,DeepSeek-R1-Distill-Qwen-14B,English,macro_f1,0.6169059794,deepseek-r1:14b
-Sentiment,DeepSeek-R1-Distill-Qwen-14B,English,micro_f1,0.6173076923,deepseek-r1:14b
-Sentiment,LLaMA 3.3,English,macro_f1,0.7486693947,llama3.3:latest
-Sentiment,LLaMA 3.3,English,micro_f1,0.745,llama3.3:latest
-Sentiment,Gemma 3,English,macro_f1,0.7675997828,gemma3:27b
-Sentiment,Gemma 3,English,micro_f1,0.7661538462,gemma3:27b
-Sentiment,GPT-4o-mini,English,macro_f1,0.7331263778,gpt-4o-mini-2024-07-18
-Sentiment,GPT-4o-mini,English,micro_f1,0.7334615385,gpt-4o-mini-2024-07-18
-Sentiment,GPT-3.5-Turbo,English,macro_f1,0.6997700528,gpt-3.5-turbo-0125
-Sentiment,GPT-3.5-Turbo,English,micro_f1,0.6976923077,gpt-3.5-turbo-0125
-Sentiment,GPT-4o,English,macro_f1,0.7710796128,gpt-4o-2024-08-06
-Sentiment,GPT-4o,English,micro_f1,0.7730769231,gpt-4o-2024-08-06
-Sentiment,GPT-5-Nano,English,macro_f1,0.751873943,gpt-5-nano-2025-08-07
-Sentiment,GPT-5-Nano,English,micro_f1,0.7492307692,gpt-5-nano-2025-08-07
-Sentiment,GPT-5-mini,English,macro_f1,0.7731097442,gpt-5-mini-2025-08-07
-Sentiment,GPT-5-mini,English,micro_f1,0.7707692308,gpt-5-mini-2025-08-07
-Sentiment,GPT-5,English,macro_f1,0.784194889,gpt-5
-Sentiment,GPT-5,English,micro_f1,0.7819230769,gpt-5
-Sentiment,Qwen 3,English,macro_f1,0.7439452912,qwen3:32b
-Sentiment,Qwen 3,English,micro_f1,0.7434615385,qwen3:32b
-Sentiment,LLaMA 4 Scout,English,macro_f1,0.7052057035,llama4:scout
-Sentiment,LLaMA 4 Scout,English,micro_f1,0.7023076923,llama4:scout
-Sentiment,Gemini 2.5 Flash,English,macro_f1,0.7675114266,google/gemini-2.5-flash
-Sentiment,Gemini 2.5 Flash,English,micro_f1,0.7676923077,google/gemini-2.5-flash
-Sentiment,Mistral Medium 3.1,English,macro_f1,0.75935356,mistralai/mistral-medium-3.1
-Sentiment,Mistral Medium 3.1,English,micro_f1,0.7566839777,mistralai/mistral-medium-3.1
-Sentiment,GaMS-27B-Instruct,English,macro_f1,0.532698836,GaMS-27B
-Sentiment,GaMS-27B-Instruct,English,micro_f1,0.5407592985,GaMS-27B
+Sentiment,Gemini 4 Neon,Croatian,macro_f1,0.7836508338,google/gemini-4-neon:batch
+Sentiment,Gemini 4 Hydrogen,Croatian,macro_f1,0.7704152568,google/gemini-4-hydrogen:batch
+Sentiment,Gemini 3.1 Pro,Croatian,macro_f1,0.7620146731,google/gemini-3.1-pro-preview:batch
+Sentiment,GPT 6.1 Terra,Croatian,macro_f1,0.7584796053,openai/gpt-6.1-terra:batch
+Sentiment,Claude Opus 5.5,Croatian,macro_f1,0.7659925352,anthropic/claude-opus-5.5:batch
+Sentiment,Gemini 2.5 Pro,Croatian,macro_f1,0.7749957028,google/gemini-2.5-pro
+Sentiment,GPT 6 Luna,Croatian,macro_f1,0.7646869943,openai/gpt-6-luna:batch
+Sentiment,Gemini 3.1 Flash,Croatian,macro_f1,0.7741714422,google/gemini-3.1-flash-lite:batch
+Sentiment,Claude Opus 5.5,Croatian,macro_f1,0.7643148527,anthropic/claude-opus-5.5
+Sentiment,Claude Sonnet 4.6,Croatian,macro_f1,0.7556940394,anthropic/claude-sonnet-4.6
+Sentiment,Claude Opus 4.6,Croatian,macro_f1,0.7552725559,anthropic/claude-opus-4.6
+Sentiment,Claude Sonnet 5.5,Croatian,macro_f1,0.7778640458,anthropic/claude-sonnet-5.5
+Sentiment,GPT 5.4,Croatian,macro_f1,0.7686906831,openai/gpt-5.4
+Sentiment,Gemma 4 31b,Croatian,macro_f1,0.7672884747,google/gemma-4-31b-it
+Sentiment,Gemma 4 26b,Croatian,macro_f1,0.7496866385,google/gemma-4-26b-a4b-it
+Sentiment,Gemini 4 Neon,Croatian,micro_f1,0.8076347305,google/gemini-4-neon:batch
+Sentiment,Gemini 4 Hydrogen,Croatian,micro_f1,0.8001497006,google/gemini-4-hydrogen:batch
+Sentiment,Gemini 3.1 Pro,Croatian,micro_f1,0.7956586826,google/gemini-3.1-pro-preview:batch
+Sentiment,GPT 6.1 Terra,Croatian,micro_f1,0.7791916168,openai/gpt-6.1-terra:batch
+Sentiment,Claude Opus 5.5,Croatian,micro_f1,0.7949101796,anthropic/claude-opus-5.5:batch
+Sentiment,Gemini 2.5 Pro,Croatian,micro_f1,0.7911676647,google/gemini-2.5-pro
+Sentiment,GPT 6 Luna,Croatian,micro_f1,0.7821856287,openai/gpt-6-luna:batch
+Sentiment,Gemini 3.1 Flash,Croatian,micro_f1,0.7941616766,google/gemini-3.1-flash-lite:batch
+Sentiment,Claude Opus 5.5,Croatian,micro_f1,0.7926646707,anthropic/claude-opus-5.5
+Sentiment,Claude Sonnet 4.6,Croatian,micro_f1,0.7747005988,anthropic/claude-sonnet-4.6
+Sentiment,Claude Opus 4.6,Croatian,micro_f1,0.7799401198,anthropic/claude-opus-4.6
+Sentiment,Claude Sonnet 5.5,Croatian,micro_f1,0.7964071856,anthropic/claude-sonnet-5.5
+Sentiment,GPT 5.4,Croatian,micro_f1,0.7866766467,openai/gpt-5.4
+Sentiment,Gemma 4 31b,Croatian,micro_f1,0.7851796407,google/gemma-4-31b-it
+Sentiment,Gemma 4 26b,Croatian,micro_f1,0.7717065868,google/gemma-4-26b-a4b-it
 Sentiment,XLM-R-ParlaSent,Serbian,macro_f1,0.7100055038,XLM-R-ParlaSent
 Sentiment,XLM-R-ParlaSent,Serbian,micro_f1,0.7318435754,XLM-R-ParlaSent
-Sentiment,DeepSeek-R1-Distill-Qwen-14B,Serbian,macro_f1,0.5973492914,deepseek-r1:14b
-Sentiment,DeepSeek-R1-Distill-Qwen-14B,Serbian,micro_f1,0.6145251397,deepseek-r1:14b
+Sentiment,DeepSeek-R1,Serbian,macro_f1,0.5973492914,deepseek-r1:14b
+Sentiment,DeepSeek-R1,Serbian,micro_f1,0.6145251397,deepseek-r1:14b
 Sentiment,LLaMA 3.3,Serbian,macro_f1,0.6925137552,llama3.3:latest
 Sentiment,LLaMA 3.3,Serbian,micro_f1,0.7113594041,llama3.3:latest
 Sentiment,Gemma 3,Serbian,macro_f1,0.7068391376,gemma3:27b
@@ -1167,3 +1249,117 @@ Sentiment,Mistral Medium 3.1,Serbian,macro_f1,0.7043345052,mistralai/mistral-med
 Sentiment,Mistral Medium 3.1,Serbian,micro_f1,0.7182114578,mistralai/mistral-medium-3.1
 Sentiment,GaMS-27B-Instruct,Serbian,macro_f1,0.4942587316,GaMS-27B
 Sentiment,GaMS-27B-Instruct,Serbian,micro_f1,0.552141527,GaMS-27B
+Sentiment,Gemini 4 Neon,Serbian,macro_f1,0.7690758908,google/gemini-4-neon:batch
+Sentiment,Gemini 4 Hydrogen,Serbian,macro_f1,0.7426403082,google/gemini-4-hydrogen:batch
+Sentiment,Gemini 3.1 Pro,Serbian,macro_f1,0.747986017,google/gemini-3.1-pro-preview:batch
+Sentiment,GPT 6.1 Terra,Serbian,macro_f1,0.7651059094,openai/gpt-6.1-terra:batch
+Sentiment,Claude Opus 5.5,Serbian,macro_f1,0.732105172,anthropic/claude-opus-5.5:batch
+Sentiment,Gemini 2.5 Pro,Serbian,macro_f1,0.7532081354,google/gemini-2.5-pro
+Sentiment,GPT 6 Luna,Serbian,macro_f1,0.7637409062,openai/gpt-6-luna:batch
+Sentiment,Gemini 3.1 Flash,Serbian,macro_f1,0.7461366385,google/gemini-3.1-flash-lite:batch
+Sentiment,Claude Opus 5.5,Serbian,macro_f1,0.7315979745,anthropic/claude-opus-5.5
+Sentiment,Claude Sonnet 4.6,Serbian,macro_f1,0.7259127767,anthropic/claude-sonnet-4.6
+Sentiment,Claude Opus 4.6,Serbian,macro_f1,0.7241236631,anthropic/claude-opus-4.6
+Sentiment,Claude Sonnet 5.5,Serbian,macro_f1,0.7478227462,anthropic/claude-sonnet-5.5
+Sentiment,GPT 5.4,Serbian,macro_f1,0.7451038421,openai/gpt-5.4
+Sentiment,Gemma 4 31b,Serbian,macro_f1,0.7573861803,google/gemma-4-31b-it
+Sentiment,Gemma 4 26b,Serbian,macro_f1,0.7451158912,google/gemma-4-26b-a4b-it
+Sentiment,Gemini 4 Neon,Serbian,micro_f1,0.7877094972,google/gemini-4-neon:batch
+Sentiment,Gemini 4 Hydrogen,Serbian,micro_f1,0.7709497207,google/gemini-4-hydrogen:batch
+Sentiment,Gemini 3.1 Pro,Serbian,micro_f1,0.7709497207,google/gemini-3.1-pro-preview:batch
+Sentiment,GPT 6.1 Terra,Serbian,micro_f1,0.7774674115,openai/gpt-6.1-terra:batch
+Sentiment,Claude Opus 5.5,Serbian,micro_f1,0.7616387337,anthropic/claude-opus-5.5:batch
+Sentiment,Gemini 2.5 Pro,Serbian,micro_f1,0.7728119181,google/gemini-2.5-pro
+Sentiment,GPT 6 Luna,Serbian,micro_f1,0.7802607076,openai/gpt-6-luna:batch
+Sentiment,Gemini 3.1 Flash,Serbian,micro_f1,0.7672253259,google/gemini-3.1-flash-lite:batch
+Sentiment,Claude Opus 5.5,Serbian,micro_f1,0.7597765363,anthropic/claude-opus-5.5
+Sentiment,Claude Sonnet 4.6,Serbian,micro_f1,0.7504655493,anthropic/claude-sonnet-4.6
+Sentiment,Claude Opus 4.6,Serbian,micro_f1,0.7504655493,anthropic/claude-opus-4.6
+Sentiment,Claude Sonnet 5.5,Serbian,micro_f1,0.7635009311,anthropic/claude-sonnet-5.5
+Sentiment,GPT 5.4,Serbian,micro_f1,0.7616387337,openai/gpt-5.4
+Sentiment,Gemma 4 31b,Serbian,micro_f1,0.7756052142,google/gemma-4-31b-it
+Sentiment,Gemma 4 26b,Serbian,micro_f1,0.7690875233,google/gemma-4-26b-a4b-it
+News Topic,GPT 6.1 Terra,Croatian,Macro F1,0.7379238505,openai/gpt-6.1-terra
+News Topic,GPT 6 Luna,Croatian,Macro F1,0.7322606195,openai/gpt-6-luna
+News Topic,GPT 5.4,Croatian,Macro F1,0.7410164808,openai/gpt-5.4
+News Topic,GPT 5.4 Pro,Croatian,Macro F1,0.723614757,openai/gpt-5.4-pro
+News Topic,GPT 6.1 Terra,Slovenian,Macro F1,0.7645805148,openai/gpt-6.1-terra
+News Topic,GPT 6 Luna,Slovenian,Macro F1,0.7490368925,openai/gpt-6-luna
+News Topic,GPT 5.4,Slovenian,Macro F1,0.746884677,openai/gpt-5.4
+News Topic,GPT 5.4 Pro,Slovenian,Macro F1,0.7726244524,openai/gpt-5.4-pro
+News Topic,GPT 6.1 Terra,Croatian,Micro F1,0.735395189,openai/gpt-6.1-terra
+News Topic,GPT 6 Luna,Croatian,Micro F1,0.7285223368,openai/gpt-6-luna
+News Topic,GPT 5.4,Croatian,Micro F1,0.7319587629,openai/gpt-5.4
+News Topic,GPT 5.4 Pro,Croatian,Micro F1,0.7250859107,openai/gpt-5.4-pro
+News Topic,GPT 6.1 Terra,Slovenian,Micro F1,0.7553191489,openai/gpt-6.1-terra
+News Topic,GPT 6 Luna,Slovenian,Micro F1,0.7375886525,openai/gpt-6-luna
+News Topic,GPT 5.4,Slovenian,Micro F1,0.7375886525,openai/gpt-5.4
+News Topic,GPT 5.4 Pro,Slovenian,Micro F1,0.7659574468,openai/gpt-5.4-pro
+News Topic,Gemini 4 Neon,Croatian,Macro F1,0.7468662055,google/gemini-4-neon
+News Topic,Gemini 4 Hydrogen,Croatian,Macro F1,0.7397141936,google/gemini-4-hydrogen
+News Topic,Gemini 3.1 Pro Preview,Croatian,Macro F1,0.7306510943,google/gemini-3.1-pro-preview
+News Topic,Gemini 3.1 Flash lite,Croatian,Macro F1,0.7142538005,google/gemini-3.1-flash-lite
+News Topic,Claude Sonnet 4.6,Croatian,Macro F1,0.7411250813,anthropic/claude-sonnet-4.6
+News Topic,Claude Opus 4.6,Croatian,Macro F1,0.7205138796,anthropic/claude-opus-4.6
+News Topic,Claude Haiku 4.5,Croatian,Macro F1,0.6871386429,anthropic/claude-haiku-4.5
+News Topic,Gemma 4 31B,Croatian,Macro F1,0.7301338795,google/gemma-4-31b-it
+News Topic,Gemma 4 26B,Croatian,Macro F1,0.7311156983,google/gemma-4-26b-a4b-it
+News Topic,Gemini 4 Neon,Croatian,Micro F1,0.7457044674,google/gemini-4-neon
+News Topic,Gemini 4 Hydrogen,Croatian,Micro F1,0.735395189,google/gemini-4-hydrogen
+News Topic,Gemini 3.1 Pro Preview,Croatian,Micro F1,0.7250859107,google/gemini-3.1-pro-preview
+News Topic,Gemini 3.1 Flash lite,Croatian,Micro F1,0.7147766323,google/gemini-3.1-flash-lite
+News Topic,Claude Sonnet 4.6,Croatian,Micro F1,0.7319587629,anthropic/claude-sonnet-4.6
+News Topic,Claude Opus 4.6,Croatian,Micro F1,0.7216494845,anthropic/claude-opus-4.6
+News Topic,Claude Haiku 4.5,Croatian,Micro F1,0.676975945,anthropic/claude-haiku-4.5
+News Topic,Gemma 4 31B,Croatian,Micro F1,0.7285223368,google/gemma-4-31b-it
+News Topic,Gemma 4 26B,Croatian,Micro F1,0.7319587629,google/gemma-4-26b-a4b-it
+News Topic,Gemini 4 Neon,Slovenian,Macro F1,0.7888197932,google/gemini-4-neon
+News Topic,Gemini 4 Hydrogen,Slovenian,Macro F1,0.7835736369,google/gemini-4-hydrogen
+News Topic,Gemini 3.1 Pro Preview,Slovenian,Macro F1,0.7672718306,google/gemini-3.1-pro-preview
+News Topic,Gemini 3.1 Flash lite,Slovenian,Macro F1,0.7727040259,google/gemini-3.1-flash-lite
+News Topic,Claude Sonnet 4.6,Slovenian,Macro F1,0.7373112029,anthropic/claude-sonnet-4.6
+News Topic,Claude Opus 4.6,Slovenian,Macro F1,0.7390251203,anthropic/claude-opus-4.6
+News Topic,Claude Haiku 4.5,Slovenian,Macro F1,0.6859627621,anthropic/claude-haiku-4.5
+News Topic,Gemma 4 31B,Slovenian,Macro F1,0.7648129189,google/gemma-4-31b-it
+News Topic,Gemma 4 26B,Slovenian,Macro F1,0.7593127849,google/gemma-4-26b-a4b-it
+News Topic,Gemini 4 Neon,Slovenian,Micro F1,0.780141844,google/gemini-4-neon
+News Topic,Gemini 4 Hydrogen,Slovenian,Micro F1,0.7730496454,google/gemini-4-hydrogen
+News Topic,Gemini 3.1 Pro Preview,Slovenian,Micro F1,0.7553191489,google/gemini-3.1-pro-preview
+News Topic,Gemini 3.1 Flash lite,Slovenian,Micro F1,0.7730496454,google/gemini-3.1-flash-lite
+News Topic,Claude Sonnet 4.6,Slovenian,Micro F1,0.7304964539,anthropic/claude-sonnet-4.6
+News Topic,Claude Opus 4.6,Slovenian,Micro F1,0.7304964539,anthropic/claude-opus-4.6
+News Topic,Claude Haiku 4.5,Slovenian,Micro F1,0.6666666667,anthropic/claude-haiku-4.5
+News Topic,Gemma 4 31B,Slovenian,Micro F1,0.7553191489,google/gemma-4-31b-it
+News Topic,Gemma 4 26B,Slovenian,Micro F1,0.7553191489,google/gemma-4-26b-a4b-it
+News Topic,Claude Opus 5.5,Croatian,Macro F1,0.7505170516,anthropic/claude-opus-5.5
+News Topic,Claude Opus 5.5,Slovenian,Macro F1,0.7725693881,anthropic/claude-opus-5.5
+News Topic,Claude Opus 5.5,Croatian,Micro F1,0.7457044674,anthropic/claude-opus-5.5
+News Topic,Claude Opus 5.5,Slovenian,Micro F1,0.7695035461,anthropic/claude-opus-5.5
+News Topic,Claude Sonnet 5.5,Croatian,Macro F1,0.72641781,anthropic/claude-sonnet-5.5
+News Topic,Claude Sonnet 5.5,Slovenian,Macro F1,0.7741299459,anthropic/claude-sonnet-5.5
+News Topic,Claude Sonnet 5.5,Croatian,Micro F1,0.7182130584,anthropic/claude-sonnet-5.5
+News Topic,Claude Sonnet 5.5,Slovenian,Micro F1,0.7624113475,anthropic/claude-sonnet-5.5
+News Topic,GPT 6 Terra,Croatian,Macro F1,0.7334854396807359,openai/gpt-6.1-terra
+News Topic,GPT 4o,Croatian,Macro F1,0.7313034858905134,openai/gpt-4o
+News Topic,GPT 5,Croatian,Macro F1,0.7356557287715251,openai/gpt-5
+News Topic,LLaMA 3.3,Croatian,Macro F1,0.6724678918677798,meta-llama/llama-3.3-70b-instruct
+News Topic,Mistral Large,Croatian,Macro F1,0.7270388990304182,mistralai/mistral-large-2512
+News Topic,Mistral Small,Croatian,Macro F1,0.6663690083268566,mistralai/mistral-small-2603
+News Topic,GPT 6 Terra,Croatian,Micro F1,0.7285223367697594,openai/gpt-6.1-terra
+News Topic,GPT 4o,Croatian,Micro F1,0.7285223367697594,openai/gpt-4o
+News Topic,GPT 5,Croatian,Micro F1,0.7250859106529209,openai/gpt-5
+News Topic,LLaMA 3.3,Croatian,Micro F1,0.6769759450171822,meta-llama/llama-3.3-70b-instruct
+News Topic,Mistral Large,Croatian,Micro F1,0.7216494845360825,mistralai/mistral-large-2512
+News Topic,Mistral Small,Croatian,Micro F1,0.6666666666666666,mistralai/mistral-small-2603
+News Topic,GPT 6 Terra,Slovenian,Macro F1,0.7718468579674418,openai/gpt-6.1-terra
+News Topic,GPT 4o,Slovenian,Macro F1,0.7512282326160161,openai/gpt-4o
+News Topic,GPT 5,Slovenian,Macro F1,0.7342176521568381,openai/gpt-5
+News Topic,LLaMA 3.3,Slovenian,Macro F1,0.6562364997875096,meta-llama/llama-3.3-70b-instruct
+News Topic,Mistral Large,Slovenian,Macro F1,0.7402995701749686,mistralai/mistral-large-2512
+News Topic,Mistral Small,Slovenian,Macro F1,0.7077251584058538,mistralai/mistral-small-2603
+News Topic,GPT 6 Terra,Slovenian,Micro F1,0.7624113475177305,openai/gpt-6.1-terra
+News Topic,GPT 4o,Slovenian,Micro F1,0.7446808510638298,openai/gpt-4o
+News Topic,GPT 5,Slovenian,Micro F1,0.7269503546099291,openai/gpt-5
+News Topic,LLaMA 3.3,Slovenian,Micro F1,0.648936170212766,meta-llama/llama-3.3-70b-instruct
+News Topic,Mistral Large,Slovenian,Micro F1,0.7411347517730497,mistralai/mistral-large-2512
+News Topic,Mistral Small,Slovenian,Micro F1,0.7056737588652482,mistralai/mistral-small-2603
