@@ -27,3 +27,5 @@ Genre-Automatic-Identification-Benchmark/old-results-prompt-without-description
 ParlaSent-Benchmark/runs/
 ParlaSent-Benchmark/__pycache__/
 ParlaSent-Benchmark/ParlaSent_data
+.DS_Store
+Interactive-Dashboard/.DS_Store

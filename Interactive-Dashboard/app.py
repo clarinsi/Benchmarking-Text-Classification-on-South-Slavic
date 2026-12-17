@@ -60,16 +60,22 @@ def patch_streamlit_index_html(
             flags=re.IGNORECASE,
         )
 
+        noscript_text = (
+            f"{safe_desc} This app runs Streamlit. "
+            "You need to enable JavaScript to run this app."
+        )
+        updated = re.sub(
+            r"<noscript>.*?</noscript>",
+            lambda _: f"<noscript>{noscript_text}</noscript>",
+            updated,
+            count=1,
+            flags=re.IGNORECASE | re.DOTALL,
+        )
+
         if index_path.read_text(encoding="utf-8") != updated:
             index_path.write_text(updated, encoding="utf-8")
     except OSError:
         pass
-
-
-@st.cache_resource(show_spinner=False)
-def _ensure_index_patched() -> bool:
-    patch_streamlit_index_html()
-    return True
 
 
 # ---------------------
@@ -810,7 +816,7 @@ def main():
         page_title=SEO_TITLE,
         layout="wide",
     )
-    _ensure_index_patched()
+    patch_streamlit_index_html()
     st.markdown(CUSTOM_CSS, unsafe_allow_html=True)
 
     render_header()
