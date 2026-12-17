@@ -1,7 +1,10 @@
 from pathlib import Path
 from streamlit.web import cli
 
+from app import patch_streamlit_index_html
+
 if __name__ == "__main__":
+    patch_streamlit_index_html()
     app_path = str(Path(__file__).parent.resolve() / "app.py")
 
     cli.main_run([

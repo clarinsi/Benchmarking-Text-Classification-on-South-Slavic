@@ -1,12 +1,89 @@
+import html
+import os
+import pathlib
+import re
+import shutil
+
 import streamlit as st
 import pandas as pd
 import altair as alt
 
 
 # ---------------------
+# SEO metadata (patches Streamlit's static index.html for search/link previews)
+# ---------------------
+SEO_TITLE = "CLASSLA LLM Evaluation Dashboard for South Slavic Languages"
+SEO_DESCRIPTION = (
+    "Interactive evaluation dashboard comparing large language models (LLMs) "
+    "and fine-tuned classifiers on text classification and commonsense "
+    "reasoning across South Slavic languages and dialects (CLASSLA & CLARIN.SI)."
+)
+
+
+def patch_streamlit_index_html(
+    title: str = SEO_TITLE,
+    description: str = SEO_DESCRIPTION,
+) -> None:
+    """Patch Streamlit's static index.html so crawlers see real title/description."""
+    try:
+        index_path = pathlib.Path(st.__file__).parent / "static" / "index.html"
+        if not index_path.exists():
+            return
+
+        backup_path = index_path.with_name(f"index.{st.__version__}.bck")
+        if not backup_path.exists():
+            shutil.copy2(index_path, backup_path)
+
+        source_html = backup_path.read_text(encoding="utf-8")
+        safe_title = html.escape(title, quote=True)
+        safe_desc = html.escape(description, quote=True)
+
+        updated = re.sub(
+            r"<title>.*?</title>",
+            lambda _: f"<title>{safe_title}</title>",
+            source_html,
+            count=1,
+            flags=re.IGNORECASE | re.DOTALL,
+        )
+
+        meta_tags = (
+            f'<meta name="description" content="{safe_desc}" />'
+            f'<meta property="og:title" content="{safe_title}" />'
+            f'<meta property="og:description" content="{safe_desc}" />'
+            '<meta property="og:type" content="website" />'
+        )
+        updated = re.sub(
+            r"</head>",
+            lambda _: f"    {meta_tags}\n  </head>",
+            updated,
+            count=1,
+            flags=re.IGNORECASE,
+        )
+
+        noscript_text = f"{safe_desc} Enable JavaScript to use the interactive dashboard."
+        updated = re.sub(
+            r"<noscript>.*?</noscript>",
+            lambda _: f"<noscript>{noscript_text}</noscript>",
+            updated,
+            count=1,
+            flags=re.IGNORECASE | re.DOTALL,
+        )
+
+        if index_path.read_text(encoding="utf-8") != updated:
+            index_path.write_text(updated, encoding="utf-8")
+    except OSError:
+        pass
+
+
+@st.cache_resource(show_spinner=False)
+def _ensure_index_patched() -> bool:
+    patch_streamlit_index_html()
+    return True
+
+
+# ---------------------
 # Data loading
 # ---------------------
-import os
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DEFAULT_RESULTS_CSV = os.path.join(BASE_DIR, "results.csv")
 
@@ -739,9 +816,10 @@ def render_about(df: pd.DataFrame, model_summary_lines: list[str]):
 # ---------------------
 def main():
     st.set_page_config(
-        page_title="CLASSLA LLM Evaluation Dashboard for South Slavic Languages",
+        page_title=SEO_TITLE,
         layout="wide",
     )
+    _ensure_index_patched()
     st.markdown(CUSTOM_CSS, unsafe_allow_html=True)
 
     render_header()
