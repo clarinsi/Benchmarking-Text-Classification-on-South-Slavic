@@ -289,126 +289,6 @@ COPA,Gemini 4 Hydrogen,Torlak Dialect,accuracy,0.992,google/gemini-4-hydrogen
 COPA,Gemini 4 Neon,Torlak Dialect,accuracy,0.996,google/gemini-4-neon
 COPA,GPT 6 Luna,Torlak Dialect,accuracy,0.97,openai/gpt-6-luna
 COPA,GPT 6 Terra,Torlak Dialect,accuracy,0.992,openai/gpt-6.1-terra
-Genre,X-GENRE classifier,Croatian,macro_f1,0.8942017635,X-GENRE classifier
-Genre,X-GENRE classifier,Croatian,micro_f1,0.9,X-GENRE classifier
-Genre,Mistral Medium 3.1,Croatian,macro_f1,0.7091758021,Mistral Medium 3.1
-Genre,Mistral Medium 3.1,Croatian,micro_f1,0.7375,Mistral Medium 3.1
-Genre,Gemini 2.5 Flash,Croatian,macro_f1,0.7744275126,Gemini 2.5 Flash
-Genre,Gemini 2.5 Flash,Croatian,micro_f1,0.7875,Gemini 2.5 Flash
-Genre,GPT-5-Nano,Croatian,macro_f1,0.6787414729,GPT-5-nano
-Genre,GPT-5-Nano,Croatian,micro_f1,0.6625,GPT-5-nano
-Genre,GPT-4o,Croatian,macro_f1,0.7693341019,GPT-4o
-Genre,GPT-4o,Croatian,micro_f1,0.775,GPT-4o
-Genre,GPT-5-mini,Croatian,macro_f1,0.7015012046,GPT-5-mini
-Genre,GPT-5-mini,Croatian,micro_f1,0.7125,GPT-5-mini
-Genre,GPT-3.5-Turbo,Croatian,macro_f1,0.591614493,GPT-3.5-Turbo
-Genre,GPT-3.5-Turbo,Croatian,micro_f1,0.5875,GPT-3.5-Turbo
-Genre,GPT-4o-mini,Croatian,macro_f1,0.6865160655,GPT-4o-mini
-Genre,GPT-4o-mini,Croatian,micro_f1,0.675,GPT-4o-mini
-Genre,DeepSeek-R1-Distill-Qwen-14B,Croatian,macro_f1,0.370612151,DeekSeek-R1
-Genre,DeepSeek-R1-Distill-Qwen-14B,Croatian,micro_f1,0.3966942149,DeekSeek-R1
-Genre,LLaMA 3.3,Croatian,macro_f1,0.7653672224,Llama 3.3
-Genre,LLaMA 3.3,Croatian,micro_f1,0.775,Llama 3.3
-Genre,Gemma 3,Croatian,macro_f1,0.7152421141,Gemma 3
-Genre,Gemma 3,Croatian,micro_f1,0.7375,Gemma 3
-Genre,Qwen 3,Croatian,macro_f1,0.6453351246,Qwen3
-Genre,Qwen 3,Croatian,micro_f1,0.6624203822,Qwen3
-Genre,Gemini 2.5 Pro,Croatian,macro_f1,0.6976587828,Gemini 2.5 Pro
-Genre,Gemini 2.5 Pro,Croatian,micro_f1,0.7169811321,Gemini 2.5 Pro
-Genre,GPT-5,Croatian,macro_f1,0.7223512228,GPT-5
-Genre,GPT-5,Croatian,micro_f1,0.7375,GPT-5
-Genre,GaMS-27B-Instruct,Croatian,macro_f1,0.477594418,GaMS-Instruct 27B
-Genre,GaMS-27B-Instruct,Croatian,micro_f1,0.5256410256,GaMS-Instruct 27B
-Genre,X-GENRE classifier,English,macro_f1,0.7519196907,X-GENRE classifier
-Genre,X-GENRE classifier,English,micro_f1,0.7100591716,X-GENRE classifier
-Genre,Mistral Medium 3.1,English,macro_f1,0.7244178495,Mistral Medium 3.1
-Genre,Mistral Medium 3.1,English,micro_f1,0.7790697674,Mistral Medium 3.1
-Genre,Gemini 2.5 Flash,English,macro_f1,0.7924552606,Gemini 2.5 Flash
-Genre,Gemini 2.5 Flash,English,micro_f1,0.8100775194,Gemini 2.5 Flash
-Genre,GPT-5-Nano,English,macro_f1,0.693840202,GPT-5-nano
-Genre,GPT-5-Nano,English,micro_f1,0.7286821705,GPT-5-nano
-Genre,GPT-4o,English,macro_f1,0.7466280848,GPT-4o
-Genre,GPT-4o,English,micro_f1,0.7674418605,GPT-4o
-Genre,GPT-5-mini,English,macro_f1,0.8802584512,GPT-5-mini
-Genre,GPT-5-mini,English,micro_f1,0.8333333333,GPT-5-mini
-Genre,GPT-3.5-Turbo,English,macro_f1,0.5663004689,GPT-3.5-Turbo
-Genre,GPT-3.5-Turbo,English,micro_f1,0.6485436893,GPT-3.5-Turbo
-Genre,GPT-4o-mini,English,macro_f1,0.6954659623,GPT-4o-mini
-Genre,GPT-4o-mini,English,micro_f1,0.6860465116,GPT-4o-mini
-Genre,DeepSeek-R1-Distill-Qwen-14B,English,macro_f1,0.4121807182,DeekSeek-R1
-Genre,DeepSeek-R1-Distill-Qwen-14B,English,micro_f1,0.5069767442,DeekSeek-R1
-Genre,LLaMA 3.3,English,macro_f1,0.7035087719,Llama 3.3
-Genre,LLaMA 3.3,English,micro_f1,0.7674418605,Llama 3.3
-Genre,Gemma 3,English,macro_f1,0.712072089,Gemma 3
-Genre,Gemma 3,English,micro_f1,0.7403100775,Gemma 3
-Genre,Qwen 3,English,macro_f1,0.6036905877,Qwen3
-Genre,Qwen 3,English,micro_f1,0.6614481409,Qwen3
-Genre,Gemini 2.5 Pro,English,macro_f1,0.7870319905,Gemini 2.5 Pro
-Genre,Gemini 2.5 Pro,English,micro_f1,0.8139534884,Gemini 2.5 Pro
-Genre,GPT-5,English,macro_f1,0.8353798982,GPT-5
-Genre,GPT-5,English,micro_f1,0.8333333333,GPT-5
-Genre,GaMS-27B-Instruct,English,macro_f1,0.3590420263,GaMS-Instruct 27B
-Genre,GaMS-27B-Instruct,English,micro_f1,0.3992015968,GaMS-Instruct 27B
-Genre,X-GENRE classifier,Macedonian,macro_f1,0.9111183756,X-GENRE classifier
-Genre,X-GENRE classifier,Macedonian,micro_f1,0.9125,X-GENRE classifier
-Genre,Mistral Medium 3.1,Macedonian,macro_f1,0.7406091812,Mistral Medium 3.1
-Genre,Mistral Medium 3.1,Macedonian,micro_f1,0.7625,Mistral Medium 3.1
-Genre,Gemini 2.5 Flash,Macedonian,macro_f1,0.6720828688,Gemini 2.5 Flash
-Genre,Gemini 2.5 Flash,Macedonian,micro_f1,0.675,Gemini 2.5 Flash
-Genre,GPT-5-Nano,Macedonian,macro_f1,0.6990301274,GPT-5-nano
-Genre,GPT-5-Nano,Macedonian,micro_f1,0.6875,GPT-5-nano
-Genre,GPT-4o,Macedonian,macro_f1,0.7836239847,GPT-4o
-Genre,GPT-4o,Macedonian,micro_f1,0.8,GPT-4o
-Genre,GPT-5-mini,Macedonian,macro_f1,0.6295461771,GPT-5-mini
-Genre,GPT-5-mini,Macedonian,micro_f1,0.6125,GPT-5-mini
-Genre,GPT-3.5-Turbo,Macedonian,macro_f1,0.5089927379,GPT-3.5-Turbo
-Genre,GPT-3.5-Turbo,Macedonian,micro_f1,0.5095541401,GPT-3.5-Turbo
-Genre,GPT-4o-mini,Macedonian,macro_f1,0.6732129765,GPT-4o-mini
-Genre,GPT-4o-mini,Macedonian,micro_f1,0.6625,GPT-4o-mini
-Genre,DeepSeek-R1-Distill-Qwen-14B,Macedonian,macro_f1,0.4176420071,DeekSeek-R1
-Genre,DeepSeek-R1-Distill-Qwen-14B,Macedonian,micro_f1,0.427480916,DeekSeek-R1
-Genre,LLaMA 3.3,Macedonian,macro_f1,0.7586345436,Llama 3.3
-Genre,LLaMA 3.3,Macedonian,micro_f1,0.7625,Llama 3.3
-Genre,Gemma 3,Macedonian,macro_f1,0.6911863309,Gemma 3
-Genre,Gemma 3,Macedonian,micro_f1,0.7,Gemma 3
-Genre,Qwen 3,Macedonian,macro_f1,0.6081278806,Qwen3
-Genre,Qwen 3,Macedonian,micro_f1,0.6025641026,Qwen3
-Genre,Gemini 2.5 Pro,Macedonian,macro_f1,0.7001271561,Gemini 2.5 Pro
-Genre,Gemini 2.5 Pro,Macedonian,micro_f1,0.7,Gemini 2.5 Pro
-Genre,GPT-5,Macedonian,macro_f1,0.7166651003,GPT-5
-Genre,GPT-5,Macedonian,micro_f1,0.7125,GPT-5
-Genre,GaMS-27B-Instruct,Macedonian,macro_f1,0.3470829244,GaMS-Instruct 27B
-Genre,GaMS-27B-Instruct,Macedonian,micro_f1,0.3708609272,GaMS-Instruct 27B
-Genre,X-GENRE classifier,Slovenian,macro_f1,0.9356251592,X-GENRE classifier
-Genre,X-GENRE classifier,Slovenian,micro_f1,0.9375,X-GENRE classifier
-Genre,Mistral Medium 3.1,Slovenian,macro_f1,0.751346917,Mistral Medium 3.1
-Genre,Mistral Medium 3.1,Slovenian,micro_f1,0.775,Mistral Medium 3.1
-Genre,Gemini 2.5 Flash,Slovenian,macro_f1,0.7184625761,Gemini 2.5 Flash
-Genre,Gemini 2.5 Flash,Slovenian,micro_f1,0.725,Gemini 2.5 Flash
-Genre,GPT-5-Nano,Slovenian,macro_f1,0.7169565671,GPT-5-nano
-Genre,GPT-5-Nano,Slovenian,micro_f1,0.7125,GPT-5-nano
-Genre,GPT-4o,Slovenian,macro_f1,0.7951393223,GPT-4o
-Genre,GPT-4o,Slovenian,micro_f1,0.8,GPT-4o
-Genre,GPT-5-mini,Slovenian,macro_f1,0.7850344304,GPT-5-mini
-Genre,GPT-5-mini,Slovenian,micro_f1,0.7875,GPT-5-mini
-Genre,GPT-3.5-Turbo,Slovenian,macro_f1,0.5946141902,GPT-3.5-Turbo
-Genre,GPT-3.5-Turbo,Slovenian,micro_f1,0.5875,GPT-3.5-Turbo
-Genre,GPT-4o-mini,Slovenian,macro_f1,0.7041569542,GPT-4o-mini
-Genre,GPT-4o-mini,Slovenian,micro_f1,0.7,GPT-4o-mini
-Genre,DeepSeek-R1-Distill-Qwen-14B,Slovenian,macro_f1,0.3547914504,DeekSeek-R1
-Genre,DeepSeek-R1-Distill-Qwen-14B,Slovenian,micro_f1,0.3966942149,DeekSeek-R1
-Genre,LLaMA 3.3,Slovenian,macro_f1,0.7581485295,Llama 3.3
-Genre,LLaMA 3.3,Slovenian,micro_f1,0.7625,Llama 3.3
-Genre,Gemma 3,Slovenian,macro_f1,0.6729628357,Gemma 3
-Genre,Gemma 3,Slovenian,micro_f1,0.6625,Gemma 3
-Genre,Qwen 3,Slovenian,macro_f1,0.6646998213,Qwen3
-Genre,Qwen 3,Slovenian,micro_f1,0.6582278481,Qwen3
-Genre,Gemini 2.5 Pro,Slovenian,macro_f1,0.7472632626,Gemini 2.5 Pro
-Genre,Gemini 2.5 Pro,Slovenian,micro_f1,0.7547169811,Gemini 2.5 Pro
-Genre,GPT-5,Slovenian,macro_f1,0.7852625445,GPT-5
-Genre,GPT-5,Slovenian,micro_f1,0.7875,GPT-5
-Genre,GaMS-27B-Instruct,Slovenian,macro_f1,0.3803979098,GaMS-Instruct 27B
-Genre,GaMS-27B-Instruct,Slovenian,micro_f1,0.4129032258,GaMS-Instruct 27B
 News Topic,GPT-5,Croatian,macro_f1,0.749,gpt-5
 News Topic,GPT-5,Croatian,micro_f1,0.746,gpt-5
 News Topic,Gemini 2.5 Flash,Croatian,macro_f1,0.747,google/gemini-2.5-flash
@@ -521,6 +401,94 @@ News Topic,Claude Opus 4.6,Slovenian,micro_f1,0.7304964539,anthropic/claude-opus
 News Topic,Claude Haiku 4.5,Slovenian,micro_f1,0.6666666667,anthropic/claude-haiku-4.5
 News Topic,Gemma 4 31B,Slovenian,micro_f1,0.7553191489,google/gemma-4-31b-it
 News Topic,Gemma 4 26B,Slovenian,micro_f1,0.7553191489,google/gemma-4-26b-a4b-it
+News Topic,GPT 6.1 Terra,Croatian,macro_f1,0.7379238505,openai/gpt-6.1-terra
+News Topic,GPT 6 Luna,Croatian,macro_f1,0.7322606195,openai/gpt-6-luna
+News Topic,GPT 5.4,Croatian,macro_f1,0.7410164808,openai/gpt-5.4
+News Topic,GPT 5.4 Pro,Croatian,macro_f1,0.723614757,openai/gpt-5.4-pro
+News Topic,GPT 6.1 Terra,Slovenian,macro_f1,0.7645805148,openai/gpt-6.1-terra
+News Topic,GPT 6 Luna,Slovenian,macro_f1,0.7490368925,openai/gpt-6-luna
+News Topic,GPT 5.4,Slovenian,macro_f1,0.746884677,openai/gpt-5.4
+News Topic,GPT 5.4 Pro,Slovenian,macro_f1,0.7726244524,openai/gpt-5.4-pro
+News Topic,GPT 6.1 Terra,Croatian,micro_f1,0.735395189,openai/gpt-6.1-terra
+News Topic,GPT 6 Luna,Croatian,micro_f1,0.7285223368,openai/gpt-6-luna
+News Topic,GPT 5.4,Croatian,micro_f1,0.7319587629,openai/gpt-5.4
+News Topic,GPT 5.4 Pro,Croatian,micro_f1,0.7250859107,openai/gpt-5.4-pro
+News Topic,GPT 6.1 Terra,Slovenian,micro_f1,0.7553191489,openai/gpt-6.1-terra
+News Topic,GPT 6 Luna,Slovenian,micro_f1,0.7375886525,openai/gpt-6-luna
+News Topic,GPT 5.4,Slovenian,micro_f1,0.7375886525,openai/gpt-5.4
+News Topic,GPT 5.4 Pro,Slovenian,micro_f1,0.7659574468,openai/gpt-5.4-pro
+News Topic,Gemini 4 Neon,Croatian,macro_f1,0.7468662055,google/gemini-4-neon
+News Topic,Gemini 4 Hydrogen,Croatian,macro_f1,0.7397141936,google/gemini-4-hydrogen
+News Topic,Gemini 3.1 Pro Preview,Croatian,macro_f1,0.7306510943,google/gemini-3.1-pro-preview
+News Topic,Gemini 3.1 Flash lite,Croatian,macro_f1,0.7142538005,google/gemini-3.1-flash-lite
+News Topic,Claude Sonnet 4.6,Croatian,macro_f1,0.7411250813,anthropic/claude-sonnet-4.6
+News Topic,Claude Opus 4.6,Croatian,macro_f1,0.7205138796,anthropic/claude-opus-4.6
+News Topic,Claude Haiku 4.5,Croatian,macro_f1,0.6871386429,anthropic/claude-haiku-4.5
+News Topic,Gemma 4 31B,Croatian,macro_f1,0.7301338795,google/gemma-4-31b-it
+News Topic,Gemma 4 26B,Croatian,macro_f1,0.7311156983,google/gemma-4-26b-a4b-it
+News Topic,Gemini 4 Neon,Croatian,micro_f1,0.7457044674,google/gemini-4-neon
+News Topic,Gemini 4 Hydrogen,Croatian,micro_f1,0.735395189,google/gemini-4-hydrogen
+News Topic,Gemini 3.1 Pro Preview,Croatian,micro_f1,0.7250859107,google/gemini-3.1-pro-preview
+News Topic,Gemini 3.1 Flash lite,Croatian,micro_f1,0.7147766323,google/gemini-3.1-flash-lite
+News Topic,Claude Sonnet 4.6,Croatian,micro_f1,0.7319587629,anthropic/claude-sonnet-4.6
+News Topic,Claude Opus 4.6,Croatian,micro_f1,0.7216494845,anthropic/claude-opus-4.6
+News Topic,Claude Haiku 4.5,Croatian,micro_f1,0.676975945,anthropic/claude-haiku-4.5
+News Topic,Gemma 4 31B,Croatian,micro_f1,0.7285223368,google/gemma-4-31b-it
+News Topic,Gemma 4 26B,Croatian,micro_f1,0.7319587629,google/gemma-4-26b-a4b-it
+News Topic,Gemini 4 Neon,Slovenian,macro_f1,0.7888197932,google/gemini-4-neon
+News Topic,Gemini 4 Hydrogen,Slovenian,macro_f1,0.7835736369,google/gemini-4-hydrogen
+News Topic,Gemini 3.1 Pro Preview,Slovenian,macro_f1,0.7672718306,google/gemini-3.1-pro-preview
+News Topic,Gemini 3.1 Flash lite,Slovenian,macro_f1,0.7727040259,google/gemini-3.1-flash-lite
+News Topic,Claude Sonnet 4.6,Slovenian,macro_f1,0.7373112029,anthropic/claude-sonnet-4.6
+News Topic,Claude Opus 4.6,Slovenian,macro_f1,0.7390251203,anthropic/claude-opus-4.6
+News Topic,Claude Haiku 4.5,Slovenian,macro_f1,0.6859627621,anthropic/claude-haiku-4.5
+News Topic,Gemma 4 31B,Slovenian,macro_f1,0.7648129189,google/gemma-4-31b-it
+News Topic,Gemma 4 26B,Slovenian,macro_f1,0.7593127849,google/gemma-4-26b-a4b-it
+News Topic,Gemini 4 Neon,Slovenian,micro_f1,0.780141844,google/gemini-4-neon
+News Topic,Gemini 4 Hydrogen,Slovenian,micro_f1,0.7730496454,google/gemini-4-hydrogen
+News Topic,Gemini 3.1 Pro Preview,Slovenian,micro_f1,0.7553191489,google/gemini-3.1-pro-preview
+News Topic,Gemini 3.1 Flash lite,Slovenian,micro_f1,0.7730496454,google/gemini-3.1-flash-lite
+News Topic,Claude Sonnet 4.6,Slovenian,micro_f1,0.7304964539,anthropic/claude-sonnet-4.6
+News Topic,Claude Opus 4.6,Slovenian,micro_f1,0.7304964539,anthropic/claude-opus-4.6
+News Topic,Claude Haiku 4.5,Slovenian,micro_f1,0.6666666667,anthropic/claude-haiku-4.5
+News Topic,Gemma 4 31B,Slovenian,micro_f1,0.7553191489,google/gemma-4-31b-it
+News Topic,Gemma 4 26B,Slovenian,micro_f1,0.7553191489,google/gemma-4-26b-a4b-it
+News Topic,Claude Opus 5.5,Croatian,macro_f1,0.7505170516,anthropic/claude-opus-5.5
+News Topic,Claude Opus 5.5,Slovenian,macro_f1,0.7725693881,anthropic/claude-opus-5.5
+News Topic,Claude Opus 5.5,Croatian,micro_f1,0.7457044674,anthropic/claude-opus-5.5
+News Topic,Claude Opus 5.5,Slovenian,micro_f1,0.7695035461,anthropic/claude-opus-5.5
+News Topic,Claude Sonnet 5.5,Croatian,macro_f1,0.72641781,anthropic/claude-sonnet-5.5
+News Topic,Claude Sonnet 5.5,Slovenian,macro_f1,0.7741299459,anthropic/claude-sonnet-5.5
+News Topic,Claude Sonnet 5.5,Croatian,micro_f1,0.7182130584,anthropic/claude-sonnet-5.5
+News Topic,Claude Sonnet 5.5,Slovenian,micro_f1,0.7624113475,anthropic/claude-sonnet-5.5
+News Topic,GPT 6 Terra,Croatian,macro_f1,0.7334854397,openai/gpt-6.1-terra
+News Topic,GPT 4o,Croatian,macro_f1,0.7313034859,openai/gpt-4o
+News Topic,GPT 5,Croatian,macro_f1,0.7356557288,openai/gpt-5
+News Topic,LLaMA 3.3,Croatian,macro_f1,0.6724678919,meta-llama/llama-3.3-70b-instruct
+News Topic,Mistral Large,Croatian,macro_f1,0.727038899,mistralai/mistral-large-2512
+News Topic,Mistral Small,Croatian,macro_f1,0.6663690083,mistralai/mistral-small-2603
+News Topic,GPT 6 Terra,Croatian,micro_f1,0.7285223368,openai/gpt-6.1-terra
+News Topic,GPT 4o,Croatian,micro_f1,0.7285223368,openai/gpt-4o
+News Topic,GPT 5,Croatian,micro_f1,0.7250859107,openai/gpt-5
+News Topic,LLaMA 3.3,Croatian,micro_f1,0.676975945,meta-llama/llama-3.3-70b-instruct
+News Topic,Mistral Large,Croatian,micro_f1,0.7216494845,mistralai/mistral-large-2512
+News Topic,Mistral Small,Croatian,micro_f1,0.6666666667,mistralai/mistral-small-2603
+News Topic,GPT 6 Terra,Slovenian,macro_f1,0.771846858,openai/gpt-6.1-terra
+News Topic,GPT 4o,Slovenian,macro_f1,0.7512282326,openai/gpt-4o
+News Topic,GPT 5,Slovenian,macro_f1,0.7342176522,openai/gpt-5
+News Topic,LLaMA 3.3,Slovenian,macro_f1,0.6562364998,meta-llama/llama-3.3-70b-instruct
+News Topic,Mistral Large,Slovenian,macro_f1,0.7402995702,mistralai/mistral-large-2512
+News Topic,Mistral Small,Slovenian,macro_f1,0.7077251584,mistralai/mistral-small-2603
+News Topic,GPT 6 Terra,Slovenian,micro_f1,0.7624113475,openai/gpt-6.1-terra
+News Topic,GPT 4o,Slovenian,micro_f1,0.7446808511,openai/gpt-4o
+News Topic,GPT 5,Slovenian,micro_f1,0.7269503546,openai/gpt-5
+News Topic,LLaMA 3.3,Slovenian,micro_f1,0.6489361702,meta-llama/llama-3.3-70b-instruct
+News Topic,Mistral Large,Slovenian,micro_f1,0.7411347518,mistralai/mistral-large-2512
+News Topic,Mistral Small,Slovenian,micro_f1,0.7056737589,mistralai/mistral-small-2603
+News Topic,DeepSeek-R1,Slovenian,micro_f1,0.7092198582,deepseek/deepseek-r1-0528
+News Topic,DeepSeek-R1,Slovenian,macro_f1,0.7156263551,deepseek/deepseek-r1-0528
+News Topic,DeepSeek-R1,Croatian,micro_f1,0.704467354,deepseek/deepseek-r1-0528
+News Topic,DeepSeek-R1,Croatian,macro_f1,0.7074149207,deepseek/deepseek-r1-0528
 Parliamentary Speech Topic,ParlaCAP-classifier,Bosnian,macro_f1,0.6460589751,ParlaCAP-classifier
 Parliamentary Speech Topic,ParlaCAP-classifier,Bosnian,micro_f1,0.645631068,ParlaCAP-classifier
 Parliamentary Speech Topic,Gemma 3,Bosnian,macro_f1,0.5103113923,gemma3:27b
@@ -649,6 +617,102 @@ Parliamentary Speech Topic,Mistral Small 3.2,Serbian,macro_f1,0.6013668853,mistr
 Parliamentary Speech Topic,Mistral Small 3.2,Serbian,micro_f1,0.5949656751,mistralai/mistral-small-3.2-24b-instruct
 Parliamentary Speech Topic,GaMS-27B-Instruct,Serbian,macro_f1,0.2702223544,GaMS-27B
 Parliamentary Speech Topic,GaMS-27B-Instruct,Serbian,micro_f1,0.2723112128,GaMS-27B
+Parliamentary Speech Topic,Gemini 3.1 Flesh Lite,Bosnian,macro_f1,0.5583337447,google/gemini-3.1-flash-lite-preview
+Parliamentary Speech Topic,Claude Haiku 4.5,Bosnian,macro_f1,0.5857509144,anthropic/claude-haiku-4.5
+Parliamentary Speech Topic,Gemma 4 26b,Bosnian,macro_f1,0.6070986543,google/gemma-4-26b-a4b-it
+Parliamentary Speech Topic,Claude Sonnet 5.5,Bosnian,macro_f1,0.6101199262,anthropic/claude-sonnet-5.5
+Parliamentary Speech Topic,Claude Opus 4.6,Bosnian,macro_f1,0.6159495375,anthropic/claude-opus-4.6
+Parliamentary Speech Topic,Mistral Large,Bosnian,macro_f1,0.6277918976,mistralai/mistral-large-4-0
+Parliamentary Speech Topic,Gemini 4 Hydrogen,Bosnian,macro_f1,0.6330600518,google/gemini-4-hydrogen
+Parliamentary Speech Topic,Gemini 3 Flash Preview,Bosnian,macro_f1,0.6394883343,google/gemini-3-flash-preview
+Parliamentary Speech Topic,Gemma 4 31b,Bosnian,macro_f1,0.6434113737,google/gemma-4-31b-it
+Parliamentary Speech Topic,Claude Sonnet 4.6,Bosnian,macro_f1,0.6443392916,anthropic/claude-sonnet-4.6
+Parliamentary Speech Topic,Gemini 3.1 Flesh Lite,Bosnian,micro_f1,0.5449029126,google/gemini-3.1-flash-lite-preview
+Parliamentary Speech Topic,Claude Haiku 4.5,Bosnian,micro_f1,0.5764563107,anthropic/claude-haiku-4.5
+Parliamentary Speech Topic,Gemma 4 26b,Bosnian,micro_f1,0.6152912621,google/gemma-4-26b-a4b-it
+Parliamentary Speech Topic,Claude Sonnet 5.5,Bosnian,micro_f1,0.6067961165,anthropic/claude-sonnet-5.5
+Parliamentary Speech Topic,Claude Opus 4.6,Bosnian,micro_f1,0.6213592233,anthropic/claude-opus-4.6
+Parliamentary Speech Topic,Mistral Large,Bosnian,micro_f1,0.6419902913,mistralai/mistral-large-4-0
+Parliamentary Speech Topic,Gemini 4 Hydrogen,Bosnian,micro_f1,0.6298543689,google/gemini-4-hydrogen
+Parliamentary Speech Topic,Gemini 3 Flash Preview,Bosnian,micro_f1,0.6201456311,google/gemini-3-flash-preview
+Parliamentary Speech Topic,Gemma 4 31b,Bosnian,micro_f1,0.6383495146,google/gemma-4-31b-it
+Parliamentary Speech Topic,Claude Sonnet 4.6,Bosnian,micro_f1,0.6565533981,anthropic/claude-sonnet-4.6
+Parliamentary Speech Topic,Gemini 3.1 Flesh Lite,English,macro_f1,0.7069778587,google/gemini-3.1-flash-lite-preview
+Parliamentary Speech Topic,Claude Haiku 4.5,English,macro_f1,0.7068570366,anthropic/claude-haiku-4.5
+Parliamentary Speech Topic,Gemma 4 26b,English,macro_f1,0.6776912782,google/gemma-4-26b-a4b-it
+Parliamentary Speech Topic,Claude Sonnet 5.5,English,macro_f1,0.7307400454,anthropic/claude-sonnet-5.5
+Parliamentary Speech Topic,Claude Opus 4.6,English,macro_f1,0.694730507,anthropic/claude-opus-4.6
+Parliamentary Speech Topic,Mistral Large,English,macro_f1,0.729963877,mistralai/mistral-large-4-0
+Parliamentary Speech Topic,Gemini 4 Hydrogen,English,macro_f1,0.7552102796,google/gemini-4-hydrogen
+Parliamentary Speech Topic,Gemini 3 Flash Preview,English,macro_f1,0.7338863034,google/gemini-3-flash-preview
+Parliamentary Speech Topic,Gemma 4 31b,English,macro_f1,0.7317413752,google/gemma-4-31b-it
+Parliamentary Speech Topic,Claude Sonnet 4.6,English,macro_f1,0.6966536555,anthropic/claude-sonnet-4.6
+Parliamentary Speech Topic,Gemini 3.1 Flesh Lite,English,micro_f1,0.703196347,google/gemini-3.1-flash-lite-preview
+Parliamentary Speech Topic,Claude Haiku 4.5,English,micro_f1,0.7043378995,anthropic/claude-haiku-4.5
+Parliamentary Speech Topic,Gemma 4 26b,English,micro_f1,0.6780821918,google/gemma-4-26b-a4b-it
+Parliamentary Speech Topic,Claude Sonnet 5.5,English,micro_f1,0.7260273973,anthropic/claude-sonnet-5.5
+Parliamentary Speech Topic,Claude Opus 4.6,English,micro_f1,0.6883561644,anthropic/claude-opus-4.6
+Parliamentary Speech Topic,Mistral Large,English,micro_f1,0.7317351598,mistralai/mistral-large-4-0
+Parliamentary Speech Topic,Gemini 4 Hydrogen,English,micro_f1,0.75,google/gemini-4-hydrogen
+Parliamentary Speech Topic,Gemini 3 Flash Preview,English,micro_f1,0.7294520548,google/gemini-3-flash-preview
+Parliamentary Speech Topic,Gemma 4 31b,English,micro_f1,0.7317351598,google/gemma-4-31b-it
+Parliamentary Speech Topic,Claude Sonnet 4.6,English,micro_f1,0.6974885845,anthropic/claude-sonnet-4.6
+Parliamentary Speech Topic,Gemini 3.1 Flesh Lite,Croatian,macro_f1,0.6518735592,google/gemini-3.1-flash-lite-preview
+Parliamentary Speech Topic,Claude Haiku 4.5,Croatian,macro_f1,0.630538158,anthropic/claude-haiku-4.5
+Parliamentary Speech Topic,Gemma 4 26b,Croatian,macro_f1,0.683719478,google/gemma-4-26b-a4b-it
+Parliamentary Speech Topic,Claude Sonnet 5.5,Croatian,macro_f1,0.6833968196,anthropic/claude-sonnet-5.5
+Parliamentary Speech Topic,Claude Opus 4.6,Croatian,macro_f1,0.6740547242,anthropic/claude-opus-4.6
+Parliamentary Speech Topic,Mistral Large,Croatian,macro_f1,0.6717376381,mistralai/mistral-large-4-0
+Parliamentary Speech Topic,Gemini 4 Hydrogen,Croatian,macro_f1,0.7070382142,google/gemini-4-hydrogen
+Parliamentary Speech Topic,Gemini 3 Flash Preview,Croatian,macro_f1,0.678006654,google/gemini-3-flash-preview
+Parliamentary Speech Topic,Gemma 4 31b,Croatian,macro_f1,0.6910380768,google/gemma-4-31b-it
+Parliamentary Speech Topic,Claude Sonnet 4.6,Croatian,macro_f1,0.679145771,anthropic/claude-sonnet-4.6
+Parliamentary Speech Topic,Gemini 3.1 Flesh Lite,Croatian,micro_f1,0.6329113924,google/gemini-3.1-flash-lite-preview
+Parliamentary Speech Topic,Claude Haiku 4.5,Croatian,micro_f1,0.6202531646,anthropic/claude-haiku-4.5
+Parliamentary Speech Topic,Gemma 4 26b,Croatian,micro_f1,0.6754890679,google/gemma-4-26b-a4b-it
+Parliamentary Speech Topic,Claude Sonnet 5.5,Croatian,micro_f1,0.6708860759,anthropic/claude-sonnet-5.5
+Parliamentary Speech Topic,Claude Opus 4.6,Croatian,micro_f1,0.66283084,anthropic/claude-opus-4.6
+Parliamentary Speech Topic,Mistral Large,Croatian,micro_f1,0.665132336,mistralai/mistral-large-4-0
+Parliamentary Speech Topic,Gemini 4 Hydrogen,Croatian,micro_f1,0.6962025316,google/gemini-4-hydrogen
+Parliamentary Speech Topic,Gemini 3 Flash Preview,Croatian,micro_f1,0.66858458,google/gemini-3-flash-preview
+Parliamentary Speech Topic,Gemma 4 31b,Croatian,micro_f1,0.6823935558,google/gemma-4-31b-it
+Parliamentary Speech Topic,Claude Sonnet 4.6,Croatian,micro_f1,0.6754890679,anthropic/claude-sonnet-4.6
+Parliamentary Speech Topic,Gemini 3.1 Flesh Lite,Serbian,macro_f1,0.652939487,google/gemini-3.1-flash-lite-preview
+Parliamentary Speech Topic,Claude Haiku 4.5,Serbian,macro_f1,0.6738940482,anthropic/claude-haiku-4.5
+Parliamentary Speech Topic,Gemma 4 26b,Serbian,macro_f1,0.6566798336,google/gemma-4-26b-a4b-it
+Parliamentary Speech Topic,Claude Sonnet 5.5,Serbian,macro_f1,0.6476514881,anthropic/claude-sonnet-5.5
+Parliamentary Speech Topic,Claude Opus 4.6,Serbian,macro_f1,0.6552908464,anthropic/claude-opus-4.6
+Parliamentary Speech Topic,Mistral Large,Serbian,macro_f1,0.695560675,mistralai/mistral-large-4-0
+Parliamentary Speech Topic,Gemini 4 Hydrogen,Serbian,macro_f1,0.6762814114,google/gemini-4-hydrogen
+Parliamentary Speech Topic,Gemini 3 Flash Preview,Serbian,macro_f1,0.6786598104,google/gemini-3-flash-preview
+Parliamentary Speech Topic,Gemma 4 31b,Serbian,macro_f1,0.7019916473,google/gemma-4-31b-it
+Parliamentary Speech Topic,Claude Sonnet 4.6,Serbian,macro_f1,0.694322373,anthropic/claude-sonnet-4.6
+Parliamentary Speech Topic,Gemini 3.1 Flesh Lite,Serbian,micro_f1,0.6258581236,google/gemini-3.1-flash-lite-preview
+Parliamentary Speech Topic,Claude Haiku 4.5,Serbian,micro_f1,0.6567505721,anthropic/claude-haiku-4.5
+Parliamentary Speech Topic,Gemma 4 26b,Serbian,micro_f1,0.6510297483,google/gemma-4-26b-a4b-it
+Parliamentary Speech Topic,Claude Sonnet 5.5,Serbian,micro_f1,0.6304347826,anthropic/claude-sonnet-5.5
+Parliamentary Speech Topic,Claude Opus 4.6,Serbian,micro_f1,0.6441647597,anthropic/claude-opus-4.6
+Parliamentary Speech Topic,Mistral Large,Serbian,micro_f1,0.6967963387,mistralai/mistral-large-4-0
+Parliamentary Speech Topic,Gemini 4 Hydrogen,Serbian,micro_f1,0.6590389016,google/gemini-4-hydrogen
+Parliamentary Speech Topic,Gemini 3 Flash Preview,Serbian,micro_f1,0.6590389016,google/gemini-3-flash-preview
+Parliamentary Speech Topic,Gemma 4 31b,Serbian,micro_f1,0.6922196796,google/gemma-4-31b-it
+Parliamentary Speech Topic,Claude Sonnet 4.6,Serbian,micro_f1,0.6887871854,anthropic/claude-sonnet-4.6
+Parliamentary Speech Topic,GPT 6 Luna,Croatian,macro_f1,0.6813139046,openai/gpt-6-luna
+Parliamentary Speech Topic,GPT 6 Luna,Croatian,micro_f1,0.6766398159,openai/gpt-6-luna
+Parliamentary Speech Topic,GPT 6 Luna,Serbian,macro_f1,0.6817344891,openai/gpt-6-luna
+Parliamentary Speech Topic,GPT 6 Luna,Serbian,micro_f1,0.6796338673,openai/gpt-6-luna
+Parliamentary Speech Topic,GPT 6 Luna,Bosnian,macro_f1,0.637577546,openai/gpt-6-luna
+Parliamentary Speech Topic,GPT 6 Luna,Bosnian,micro_f1,0.6577669903,openai/gpt-6-luna
+Parliamentary Speech Topic,GPT 6 Luna,English,macro_f1,0.7461683431,openai/gpt-6-luna
+Parliamentary Speech Topic,GPT 6 Luna,English,micro_f1,0.7465753425,openai/gpt-6-luna
+Parliamentary Speech Topic,GPT 6.1 Terra,Croatian,macro_f1,0.7007400231,openai/gpt-6.1-terra
+Parliamentary Speech Topic,GPT 6.1 Terra,Croatian,micro_f1,0.6950517837,openai/gpt-6.1-terra
+Parliamentary Speech Topic,GPT 6.1 Terra,Serbian,macro_f1,0.6568596709,openai/gpt-6.1-terra
+Parliamentary Speech Topic,GPT 6.1 Terra,Serbian,micro_f1,0.6453089245,openai/gpt-6.1-terra
+Parliamentary Speech Topic,GPT 6.1 Terra,Bosnian,macro_f1,0.6456491554,openai/gpt-6.1-terra
+Parliamentary Speech Topic,GPT 6.1 Terra,Bosnian,micro_f1,0.645631068,openai/gpt-6.1-terra
+Parliamentary Speech Topic,GPT 6.1 Terra,English,macro_f1,0.7424903992,openai/gpt-6.1-terra
+Parliamentary Speech Topic,GPT 6.1 Terra,English,micro_f1,0.7397260274,openai/gpt-6.1-terra
 PIQA,Claude Haiku 4.5,Bosnian,accuracy,1,anthropic/claude-haiku-4.5
 PIQA,Claude Opus 4.6,Bosnian,accuracy,1,anthropic/claude-opus-4.6
 PIQA,Claude Sonnet 4.6,Bosnian,accuracy,1,anthropic/claude-sonnet-4.6
@@ -1279,91 +1343,3 @@ Sentiment,Claude Sonnet 5.5,Serbian,micro_f1,0.7635009311,anthropic/claude-sonne
 Sentiment,GPT 5.4,Serbian,micro_f1,0.7616387337,openai/gpt-5.4
 Sentiment,Gemma 4 31b,Serbian,micro_f1,0.7756052142,google/gemma-4-31b-it
 Sentiment,Gemma 4 26b,Serbian,micro_f1,0.7690875233,google/gemma-4-26b-a4b-it
-News Topic,GPT 6.1 Terra,Croatian,macro_f1,0.7379238505,openai/gpt-6.1-terra
-News Topic,GPT 6 Luna,Croatian,macro_f1,0.7322606195,openai/gpt-6-luna
-News Topic,GPT 5.4,Croatian,macro_f1,0.7410164808,openai/gpt-5.4
-News Topic,GPT 5.4 Pro,Croatian,macro_f1,0.723614757,openai/gpt-5.4-pro
-News Topic,GPT 6.1 Terra,Slovenian,macro_f1,0.7645805148,openai/gpt-6.1-terra
-News Topic,GPT 6 Luna,Slovenian,macro_f1,0.7490368925,openai/gpt-6-luna
-News Topic,GPT 5.4,Slovenian,macro_f1,0.746884677,openai/gpt-5.4
-News Topic,GPT 5.4 Pro,Slovenian,macro_f1,0.7726244524,openai/gpt-5.4-pro
-News Topic,GPT 6.1 Terra,Croatian,micro_f1,0.735395189,openai/gpt-6.1-terra
-News Topic,GPT 6 Luna,Croatian,micro_f1,0.7285223368,openai/gpt-6-luna
-News Topic,GPT 5.4,Croatian,micro_f1,0.7319587629,openai/gpt-5.4
-News Topic,GPT 5.4 Pro,Croatian,micro_f1,0.7250859107,openai/gpt-5.4-pro
-News Topic,GPT 6.1 Terra,Slovenian,micro_f1,0.7553191489,openai/gpt-6.1-terra
-News Topic,GPT 6 Luna,Slovenian,micro_f1,0.7375886525,openai/gpt-6-luna
-News Topic,GPT 5.4,Slovenian,micro_f1,0.7375886525,openai/gpt-5.4
-News Topic,GPT 5.4 Pro,Slovenian,micro_f1,0.7659574468,openai/gpt-5.4-pro
-News Topic,Gemini 4 Neon,Croatian,macro_f1,0.7468662055,google/gemini-4-neon
-News Topic,Gemini 4 Hydrogen,Croatian,macro_f1,0.7397141936,google/gemini-4-hydrogen
-News Topic,Gemini 3.1 Pro Preview,Croatian,macro_f1,0.7306510943,google/gemini-3.1-pro-preview
-News Topic,Gemini 3.1 Flash lite,Croatian,macro_f1,0.7142538005,google/gemini-3.1-flash-lite
-News Topic,Claude Sonnet 4.6,Croatian,macro_f1,0.7411250813,anthropic/claude-sonnet-4.6
-News Topic,Claude Opus 4.6,Croatian,macro_f1,0.7205138796,anthropic/claude-opus-4.6
-News Topic,Claude Haiku 4.5,Croatian,macro_f1,0.6871386429,anthropic/claude-haiku-4.5
-News Topic,Gemma 4 31B,Croatian,macro_f1,0.7301338795,google/gemma-4-31b-it
-News Topic,Gemma 4 26B,Croatian,macro_f1,0.7311156983,google/gemma-4-26b-a4b-it
-News Topic,Gemini 4 Neon,Croatian,micro_f1,0.7457044674,google/gemini-4-neon
-News Topic,Gemini 4 Hydrogen,Croatian,micro_f1,0.735395189,google/gemini-4-hydrogen
-News Topic,Gemini 3.1 Pro Preview,Croatian,micro_f1,0.7250859107,google/gemini-3.1-pro-preview
-News Topic,Gemini 3.1 Flash lite,Croatian,micro_f1,0.7147766323,google/gemini-3.1-flash-lite
-News Topic,Claude Sonnet 4.6,Croatian,micro_f1,0.7319587629,anthropic/claude-sonnet-4.6
-News Topic,Claude Opus 4.6,Croatian,micro_f1,0.7216494845,anthropic/claude-opus-4.6
-News Topic,Claude Haiku 4.5,Croatian,micro_f1,0.676975945,anthropic/claude-haiku-4.5
-News Topic,Gemma 4 31B,Croatian,micro_f1,0.7285223368,google/gemma-4-31b-it
-News Topic,Gemma 4 26B,Croatian,micro_f1,0.7319587629,google/gemma-4-26b-a4b-it
-News Topic,Gemini 4 Neon,Slovenian,macro_f1,0.7888197932,google/gemini-4-neon
-News Topic,Gemini 4 Hydrogen,Slovenian,macro_f1,0.7835736369,google/gemini-4-hydrogen
-News Topic,Gemini 3.1 Pro Preview,Slovenian,macro_f1,0.7672718306,google/gemini-3.1-pro-preview
-News Topic,Gemini 3.1 Flash lite,Slovenian,macro_f1,0.7727040259,google/gemini-3.1-flash-lite
-News Topic,Claude Sonnet 4.6,Slovenian,macro_f1,0.7373112029,anthropic/claude-sonnet-4.6
-News Topic,Claude Opus 4.6,Slovenian,macro_f1,0.7390251203,anthropic/claude-opus-4.6
-News Topic,Claude Haiku 4.5,Slovenian,macro_f1,0.6859627621,anthropic/claude-haiku-4.5
-News Topic,Gemma 4 31B,Slovenian,macro_f1,0.7648129189,google/gemma-4-31b-it
-News Topic,Gemma 4 26B,Slovenian,macro_f1,0.7593127849,google/gemma-4-26b-a4b-it
-News Topic,Gemini 4 Neon,Slovenian,micro_f1,0.780141844,google/gemini-4-neon
-News Topic,Gemini 4 Hydrogen,Slovenian,micro_f1,0.7730496454,google/gemini-4-hydrogen
-News Topic,Gemini 3.1 Pro Preview,Slovenian,micro_f1,0.7553191489,google/gemini-3.1-pro-preview
-News Topic,Gemini 3.1 Flash lite,Slovenian,micro_f1,0.7730496454,google/gemini-3.1-flash-lite
-News Topic,Claude Sonnet 4.6,Slovenian,micro_f1,0.7304964539,anthropic/claude-sonnet-4.6
-News Topic,Claude Opus 4.6,Slovenian,micro_f1,0.7304964539,anthropic/claude-opus-4.6
-News Topic,Claude Haiku 4.5,Slovenian,micro_f1,0.6666666667,anthropic/claude-haiku-4.5
-News Topic,Gemma 4 31B,Slovenian,micro_f1,0.7553191489,google/gemma-4-31b-it
-News Topic,Gemma 4 26B,Slovenian,micro_f1,0.7553191489,google/gemma-4-26b-a4b-it
-News Topic,Claude Opus 5.5,Croatian,macro_f1,0.7505170516,anthropic/claude-opus-5.5
-News Topic,Claude Opus 5.5,Slovenian,macro_f1,0.7725693881,anthropic/claude-opus-5.5
-News Topic,Claude Opus 5.5,Croatian,micro_f1,0.7457044674,anthropic/claude-opus-5.5
-News Topic,Claude Opus 5.5,Slovenian,micro_f1,0.7695035461,anthropic/claude-opus-5.5
-News Topic,Claude Sonnet 5.5,Croatian,macro_f1,0.72641781,anthropic/claude-sonnet-5.5
-News Topic,Claude Sonnet 5.5,Slovenian,macro_f1,0.7741299459,anthropic/claude-sonnet-5.5
-News Topic,Claude Sonnet 5.5,Croatian,micro_f1,0.7182130584,anthropic/claude-sonnet-5.5
-News Topic,Claude Sonnet 5.5,Slovenian,micro_f1,0.7624113475,anthropic/claude-sonnet-5.5
-News Topic,GPT 6 Terra,Croatian,macro_f1,0.7334854397,openai/gpt-6.1-terra
-News Topic,GPT 4o,Croatian,macro_f1,0.7313034859,openai/gpt-4o
-News Topic,GPT 5,Croatian,macro_f1,0.7356557288,openai/gpt-5
-News Topic,LLaMA 3.3,Croatian,macro_f1,0.6724678919,meta-llama/llama-3.3-70b-instruct
-News Topic,Mistral Large,Croatian,macro_f1,0.727038899,mistralai/mistral-large-2512
-News Topic,Mistral Small,Croatian,macro_f1,0.6663690083,mistralai/mistral-small-2603
-News Topic,GPT 6 Terra,Croatian,micro_f1,0.7285223368,openai/gpt-6.1-terra
-News Topic,GPT 4o,Croatian,micro_f1,0.7285223368,openai/gpt-4o
-News Topic,GPT 5,Croatian,micro_f1,0.7250859107,openai/gpt-5
-News Topic,LLaMA 3.3,Croatian,micro_f1,0.676975945,meta-llama/llama-3.3-70b-instruct
-News Topic,Mistral Large,Croatian,micro_f1,0.7216494845,mistralai/mistral-large-2512
-News Topic,Mistral Small,Croatian,micro_f1,0.6666666667,mistralai/mistral-small-2603
-News Topic,GPT 6 Terra,Slovenian,macro_f1,0.771846858,openai/gpt-6.1-terra
-News Topic,GPT 4o,Slovenian,macro_f1,0.7512282326,openai/gpt-4o
-News Topic,GPT 5,Slovenian,macro_f1,0.7342176522,openai/gpt-5
-News Topic,LLaMA 3.3,Slovenian,macro_f1,0.6562364998,meta-llama/llama-3.3-70b-instruct
-News Topic,Mistral Large,Slovenian,macro_f1,0.7402995702,mistralai/mistral-large-2512
-News Topic,Mistral Small,Slovenian,macro_f1,0.7077251584,mistralai/mistral-small-2603
-News Topic,GPT 6 Terra,Slovenian,micro_f1,0.7624113475,openai/gpt-6.1-terra
-News Topic,GPT 4o,Slovenian,micro_f1,0.7446808511,openai/gpt-4o
-News Topic,GPT 5,Slovenian,micro_f1,0.7269503546,openai/gpt-5
-News Topic,LLaMA 3.3,Slovenian,micro_f1,0.6489361702,meta-llama/llama-3.3-70b-instruct
-News Topic,Mistral Large,Slovenian,micro_f1,0.7411347518,mistralai/mistral-large-2512
-News Topic,Mistral Small,Slovenian,micro_f1,0.7056737589,mistralai/mistral-small-2603
-News Topic,DeepSeek-R1,Slovenian,micro_f1,0.7092198582,deepseek/deepseek-r1-0528
-News Topic,DeepSeek-R1,Slovenian,macro_f1,0.7156263551,deepseek/deepseek-r1-0528
-News Topic,DeepSeek-R1,Croatian,micro_f1,0.704467354,deepseek/deepseek-r1-0528
-News Topic,DeepSeek-R1,Croatian,macro_f1,0.7074149207,deepseek/deepseek-r1-0528
