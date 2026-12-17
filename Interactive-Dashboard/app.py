@@ -234,6 +234,29 @@ def sanitize_filename(s: str) -> str:
 
 
 # ---------------------
+# URL state helpers
+# ---------------------
+def _current_query_params() -> dict[str, list[str]]:
+    return {k: st.query_params.get_all(k) for k in st.query_params}
+
+
+def _normalize_params(params: dict[str, str | list[str]]) -> dict[str, list[str]]:
+    return {
+        k: [str(x) for x in v] if isinstance(v, list) else [str(v)]
+        for k, v in params.items()
+    }
+
+
+def commit_page_sync(page_id: str, params: dict[str, str | list[str]]) -> None:
+    """Update browser query params when needed and record the synced snapshot."""
+    full_params = {"tab": page_id, **params} if page_id != "leaderboard" else dict(params)
+    normalized = _normalize_params(full_params)
+    if _current_query_params() != normalized:
+        st.query_params.from_dict(full_params)
+    st.session_state["_synced_qp"] = normalized
+
+
+# ---------------------
 # Visual style
 # ---------------------
 BRAND = "#0080aa"
@@ -430,7 +453,7 @@ def render_kpis(df: pd.DataFrame):
     c4.metric("Reported scores", f"{len(df):,}")
 
 
-def render_leaderboard(df: pd.DataFrame):
+def render_leaderboard(df: pd.DataFrame, url_changed: bool = False):
     st.markdown(
         '<p class="section-note">Models are ranked separately for each task–language pair by their average '
         "score (across all available metrics); ranks (1 = best) are then averaged. Only models evaluated on "
@@ -439,19 +462,49 @@ def render_leaderboard(df: pd.DataFrame):
     )
 
     tasks_all = sorted(df["task"].unique())
+    if url_changed:
+        if "tasks" in st.query_params:
+            qp_tasks = [t for t in st.query_params.get_all("tasks") if t in tasks_all]
+            st.session_state["rank_tasks"] = list(dict.fromkeys(qp_tasks))
+        else:
+            st.session_state["rank_tasks"] = tasks_all
+    elif "rank_tasks" not in st.session_state:
+        st.session_state["rank_tasks"] = tasks_all
+    else:
+        valid_tasks = [t for t in st.session_state["rank_tasks"] if t in tasks_all]
+        if valid_tasks != st.session_state["rank_tasks"]:
+            st.session_state["rank_tasks"] = valid_tasks
+
+    if url_changed:
+        st.session_state["rank_show_langs"] = (
+            st.query_params.get("show_langs", "").lower() in {"1", "true", "yes"}
+        )
+    elif "rank_show_langs" not in st.session_state:
+        st.session_state["rank_show_langs"] = False
+
     rank_tasks = st.pills(
         "Benchmarks used for the ranking",
         options=tasks_all,
         selection_mode="multi",
-        default=tasks_all,
         key="rank_tasks",
     )
+
+    def _sync_leaderboard_params(show_langs_val: bool) -> None:
+        params: dict[str, str | list[str]] = {}
+        if set(rank_tasks) != set(tasks_all):
+            params["tasks"] = rank_tasks if rank_tasks else ""
+        if show_langs_val:
+            params["show_langs"] = "1"
+        commit_page_sync("leaderboard", params)
+
     if not rank_tasks:
+        _sync_leaderboard_params(bool(st.session_state.get("rank_show_langs", False)))
         st.info("Select at least one benchmark to compute a ranking.")
         return
 
     ranking_df, tasks_per_lang, full_models = compute_model_rankings(df[df["task"].isin(rank_tasks)])
     if ranking_df.empty:
+        _sync_leaderboard_params(bool(st.session_state.get("rank_show_langs", False)))
         st.info("No model was evaluated on all selected benchmarks.")
         return
 
@@ -494,7 +547,8 @@ def render_leaderboard(df: pd.DataFrame):
         )
 
     with col_table:
-        show_langs = st.toggle("Show rank per language", value=False, key="rank_show_langs")
+        show_langs = st.toggle("Show rank per language", key="rank_show_langs")
+        _sync_leaderboard_params(show_langs)
         cols = base_cols + (lang_cols if show_langs else [])
         table = ranking_df[cols].copy()
         table.insert(0, "#", range(1, len(table) + 1))
@@ -522,32 +576,84 @@ def render_leaderboard(df: pd.DataFrame):
             )
 
 
-def render_task_explorer(df: pd.DataFrame):
+def render_task_explorer(df: pd.DataFrame, url_changed: bool = False):
     tasks = sorted(df["task"].unique())
     default_task = "COPA" if "COPA" in tasks else tasks[0]
-    task = st.segmented_control("Benchmark", options=tasks, default=default_task, key="explore_task")
+    if url_changed:
+        qp_task = st.query_params.get("task")
+        st.session_state["explore_task"] = qp_task if qp_task in tasks else default_task
+    elif "explore_task" not in st.session_state or st.session_state["explore_task"] not in tasks:
+        st.session_state["explore_task"] = default_task
+
+    task = st.segmented_control("Benchmark", options=tasks, key="explore_task")
     if not task:
         task = default_task
 
     df_t = df[df["task"] == task]
     metrics = order_metrics(sorted(df_t["metric"].unique()))
+    metric_key = f"metric_{task}"
     metric = metrics[0]
     if len(metrics) > 1:
+        if url_changed:
+            qp_metric = st.query_params.get("metric")
+            st.session_state[metric_key] = qp_metric if qp_metric in metrics else metrics[0]
+        elif metric_key not in st.session_state or st.session_state[metric_key] not in metrics:
+            st.session_state[metric_key] = metrics[0]
         metric = st.segmented_control(
-            "Metric", options=metrics, default=metrics[0], format_func=format_metric_name, key=f"metric_{task}"
+            "Metric", options=metrics, format_func=format_metric_name, key=metric_key
         ) or metrics[0]
     metric_label = format_metric_name(metric)
     df_tm = df_t[df_t["metric"] == metric]
 
     languages = sorted(df_tm["language"].unique())
     models = sorted(df_tm["model"].unique())
-    with st.expander("Filter languages and models"):
+    langs_key = f"langs_{task}"
+    models_key = f"models_{task}"
+
+    if url_changed:
+        qp_langs = [l for l in st.query_params.get_all("lang") if l in languages]
+        st.session_state[langs_key] = list(dict.fromkeys(qp_langs))
+    elif langs_key not in st.session_state:
+        st.session_state[langs_key] = []
+    else:
+        valid_langs = [l for l in st.session_state[langs_key] if l in languages]
+        if valid_langs != st.session_state[langs_key]:
+            st.session_state[langs_key] = valid_langs
+
+    if url_changed:
+        qp_models = [m for m in st.query_params.get_all("model") if m in models]
+        st.session_state[models_key] = list(dict.fromkeys(qp_models))
+    elif models_key not in st.session_state:
+        st.session_state[models_key] = []
+    else:
+        valid_models = [m for m in st.session_state[models_key] if m in models]
+        if valid_models != st.session_state[models_key]:
+            st.session_state[models_key] = valid_models
+
+    has_active_filters = bool(st.session_state[langs_key] or st.session_state[models_key])
+    with st.expander("Filter languages and models", expanded=has_active_filters):
         sel_langs = st.multiselect(
-            "Languages / dialects", languages, placeholder="All languages", key=f"langs_{task}"
+            "Languages / dialects", languages, placeholder="All languages", key=langs_key
         )
-        sel_models = st.multiselect("Models", models, placeholder="All models", key=f"models_{task}")
+        sel_models = st.multiselect("Models", models, placeholder="All models", key=models_key)
     df_tm = apply_filters(df_tm, tasks=None, languages=sel_langs, models=sel_models)
+
+    def _sync_explore_params(highlight_val: list[str] | None = None, default_hl: list[str] | None = None) -> None:
+        params: dict[str, str | list[str]] = {}
+        if len(metrics) > 1 and metric != metrics[0]:
+            params["metric"] = metric
+        if sel_langs:
+            params["lang"] = sel_langs
+        if sel_models:
+            params["model"] = sel_models
+        if highlight_val is not None and default_hl is not None and highlight_val != default_hl:
+            params["highlight"] = highlight_val if highlight_val else ""
+        if task != default_task or params:
+            params = {"task": task, **params}
+        commit_page_sync("explore", params)
+
     if df_tm.empty:
+        _sync_explore_params()
         st.warning("No results match the current filters.")
         return
 
@@ -567,13 +673,29 @@ def render_task_explorer(df: pd.DataFrame):
     plot_task_heatmap(matrix, metric_label)
 
     st.markdown("#### How models compare across languages")
+    available_models = list(matrix.index)
+    default_highlight = list(dict.fromkeys([available_models[0], available_models[len(available_models) // 2], available_models[-1]]))
+    highlight_key = f"highlight_{task}_{metric}"
+
+    if url_changed or highlight_key not in st.session_state:
+        if url_changed and "highlight" in st.query_params:
+            qp_hl = [m for m in st.query_params.get_all("highlight") if m in available_models]
+            st.session_state[highlight_key] = list(dict.fromkeys(qp_hl))[: len(HIGHLIGHT_PALETTE)]
+        else:
+            st.session_state[highlight_key] = default_highlight
+    else:
+        valid_hl = [m for m in st.session_state[highlight_key] if m in available_models][: len(HIGHLIGHT_PALETTE)]
+        if valid_hl != st.session_state[highlight_key]:
+            st.session_state[highlight_key] = valid_hl
+
     highlight = st.multiselect(
         "Highlight models",
-        options=list(matrix.index),
-        default=list(dict.fromkeys([matrix.index[0], matrix.index[len(matrix) // 2], matrix.index[-1]])),
+        options=available_models,
         max_selections=len(HIGHLIGHT_PALETTE),
-        key=f"highlight_{task}_{metric}",
+        key=highlight_key,
     )
+    _sync_explore_params(highlight, default_highlight)
+
     st.caption("By default the best, a middle and the weakest model are highlighted. Grey dots are the other models; hover over any point for details.")
     plot_language_profile(df_tm, highlight, lang_order, metric_label)
 
@@ -588,6 +710,8 @@ def render_task_explorer(df: pd.DataFrame):
 
 
 def render_about(df: pd.DataFrame, model_summary_lines: list[str]):
+    commit_page_sync("models", {})
+
     st.markdown("#### Coverage")
     st.caption("Number of models with results for each language and benchmark.")
     cov = coverage_matrix(df)
@@ -650,12 +774,34 @@ def main():
         'BERT-like models, fine-tuned to the evaluated task: [X-GENRE classifier](https://doi.org/10.57967/hf/0927) for automatic genre identification ([Kuzman et al., 2023](https://www.mdpi.com/2504-4990/5/3/59)), [IPTC XLM-R classifier](https://huggingface.co/classla/multilingual-IPTC-news-topic-classifier) for news topic classification ([Kuzman & Ljubešić, 2025](https://doi.org/10.1109/ACCESS.2025.3544814)), [ParlaCAP-classifier](https://huggingface.co/classla/ParlaCAP-Topic-Classifier) for policy topic classification ([Kuzman Pungeršek et al., 2026](http://arxiv.org/abs/2602.16516)), and [XLM-R-ParlaSent model](https://huggingface.co/classla/xlm-r-parlasent) for sentiment identification ([Mochtak et al., 2024](https://aclanthology.org/2024.lrec-main.1393/))'
     ]
 
-    tab_rank, tab_explore, tab_about = st.tabs(["Leaderboard", "Explore by benchmark", "Models & coverage"])
-    with tab_rank:
-        render_leaderboard(df)
-    with tab_explore:
-        render_task_explorer(df)
-    with tab_about:
+    tab_labels = {
+        "leaderboard": "Leaderboard",
+        "explore": "Explore by benchmark",
+        "models": "Models & coverage",
+    }
+    url_changed = st.session_state.get("_synced_qp") != _current_query_params()
+    if url_changed or "active_tab" not in st.session_state:
+        qp_tab = st.query_params.get("tab")
+        st.session_state["active_tab"] = qp_tab if qp_tab in tab_labels else "leaderboard"
+
+    active_tab = (
+        st.segmented_control(
+            "Section",
+            options=list(tab_labels.keys()),
+            format_func=tab_labels.__getitem__,
+            label_visibility="collapsed",
+            key="active_tab",
+        )
+        or st.session_state.get("_last_tab", "leaderboard")
+    )
+    st.session_state["_last_tab"] = active_tab
+    st.divider()
+
+    if active_tab == "leaderboard":
+        render_leaderboard(df, url_changed=url_changed)
+    elif active_tab == "explore":
+        render_task_explorer(df, url_changed=url_changed)
+    else:
         render_about(df, model_summary_lines)
 
 
